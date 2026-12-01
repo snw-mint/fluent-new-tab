@@ -81,7 +81,7 @@ export async function fetchDailyWallpaper(source: WallpaperType): Promise<string
         }
       }
     } else if (source === 'unsplash') {
-      const url = 'https://unsplash.snw-mint.workers.dev/photos/random?query=abstract+wallpaper&orientation=landscape';
+      const url = 'https://unsplash.snw-mint.workers.dev/photos/random';
       const res = await fetch(url);
       if (!res.ok) {
         throw new Error(`Unsplash Worker Error: ${res.status}`);
