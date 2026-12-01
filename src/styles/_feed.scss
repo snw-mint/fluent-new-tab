@@ -160,6 +160,33 @@
   }
 }
 
+.feed-nav-manage-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 160ms ease;
+
+  svg {
+    width: 1rem;
+    height: 1rem;
+    display: block;
+  }
+
+  &:hover {
+    background: var(--hover-overlay);
+    color: var(--text-color);
+  }
+}
+
 .feed-header-actions {
   display: flex;
   align-items: center;

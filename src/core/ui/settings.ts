@@ -1011,6 +1011,14 @@ export function bindFeedFeature(options: any): void {
       if (options.updateFeedVisibility) {
         options.updateFeedVisibility(checked);
       }
+
+      if (checked) {
+        import('@/core/lazy/feed-manager').then(({ getFeedUrls, openFeedModal }) => {
+          if (getFeedUrls().length === 0) {
+            openFeedModal();
+          }
+        });
+      }
     });
   }
 

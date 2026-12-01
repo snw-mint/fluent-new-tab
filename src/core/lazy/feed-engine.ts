@@ -8,7 +8,7 @@
 
 import { getById } from '@/core/shared/dom-utils';
 import { FeedData, FeedItem } from '@/core/shared/types';
-import { fetchAndValidateFeed, getFeedUrls } from '@/core/lazy/feed-manager';
+import { fetchAndValidateFeed, getFeedUrls, MAX_FEEDS, openFeedModal } from '@/core/lazy/feed-manager';
 
 const CACHE_TTL = 30 * 60 * 1000;
 let loadedFeeds: FeedData[] = [];
@@ -245,6 +245,21 @@ function renderNavTabs(): void {
 
     nav.appendChild(btn);
   });
+
+  const isAtFeedLimit = getFeedUrls().length >= MAX_FEEDS;
+  const manageBtn = document.createElement('button');
+  manageBtn.type = 'button';
+  manageBtn.className = 'feed-nav-manage-btn';
+  const manageLabel = isAtFeedLimit ? t('editLabel', 'Edit') : t('feedRssTitle', 'Add Feed');
+  manageBtn.title = manageLabel;
+  manageBtn.setAttribute('aria-label', manageLabel);
+  manageBtn.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#${isAtFeedLimit ? 'icon-edit' : 'icon-add'}" /></svg>`;
+
+  manageBtn.addEventListener('click', () => {
+    openFeedModal();
+  });
+
+  nav.appendChild(manageBtn);
 }
 
 export async function loadAndRenderFeeds(): Promise<void> {
