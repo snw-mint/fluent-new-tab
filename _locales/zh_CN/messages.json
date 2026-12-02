@@ -54,7 +54,7 @@
     "message": "壁纸"
   },
   "uploadOption": {
-    "message": "上传图片"
+    "message": "上传"
   },
   "uploadBtnText": {
     "message": "上传"
@@ -62,11 +62,14 @@
   "overlayLabel": {
     "message": "背景叠加"
   },
+  "blurLabel": {
+    "message": "背景模糊"
+  },
   "surfaceTintLabel": {
     "message": "表面色调"
   },
   "fetchingImagePlaceholder": {
-    "message": "正在加载 $SOURCE$ 图片...",
+    "message": "正在获取 $SOURCE$ 壁纸...",
     "placeholders": {
       "source": {
         "content": "$1"

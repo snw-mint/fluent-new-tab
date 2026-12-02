@@ -49,15 +49,16 @@
 
   document.documentElement.style.setProperty('--wallpaper-overlay', String(overlayOpacity));
 
+  const wallpaperSource = localStorage.getItem('wallpaperSource') || 'local';
+  const wallpaperType = localStorage.getItem('wallpaperType') || 'upload';
+  const wallpaperIsVideo = localStorage.getItem('wallpaperIsVideo') === 'true' || wallpaperType === 'pixabay';
+
   const rawBlur = localStorage.getItem('wallpaperBlur') || '0';
   const blurVal = parseFloat(rawBlur) || 0;
-  if (blurVal > 0) {
+  if (blurVal > 0 && !wallpaperIsVideo) {
     document.documentElement.style.setProperty('--wallpaper-blur', `blur(${blurVal}px)`);
     document.documentElement.setAttribute('data-wallpaper-blur', 'true');
   }
-
-  const wallpaperSource = localStorage.getItem('wallpaperSource') || 'local';
-  const wallpaperType = localStorage.getItem('wallpaperType') || 'upload';
 
   function applyEarlyWallpaper(url, id) {
     if (!url) return Promise.resolve(null);
@@ -88,6 +89,9 @@
   }
 
   if (wallpaperSource === 'api') {
+    if (wallpaperType === 'pixabay') {
+      return;
+    }
     const cacheKey = `wallpaper_cache_${wallpaperType}`;
     const cacheDuration = 10 * 60 * 60 * 1000;
 
@@ -134,6 +138,10 @@
           getReq.onsuccess = function () {
             const blob = getReq.result;
             if (blob) {
+              if (blob.type && blob.type.startsWith('video/')) {
+                resolve(null);
+                return;
+              }
               if (localStorage.getItem('wallpaper_local_cache')) {
                 localStorage.removeItem('wallpaper_local_cache');
               }
@@ -143,6 +151,10 @@
               fallbackReq.onerror = () => resolve(null);
               fallbackReq.onsuccess = function () {
                 if (fallbackReq.result) {
+                  if (fallbackReq.result.type && fallbackReq.result.type.startsWith('video/')) {
+                    resolve(null);
+                    return;
+                  }
                   if (localStorage.getItem('wallpaper_local_cache')) {
                     localStorage.removeItem('wallpaper_local_cache');
                   }

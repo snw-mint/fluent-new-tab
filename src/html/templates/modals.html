@@ -21,7 +21,7 @@
 
       <div id="wallpaperSingleDropzoneWrapper" class="dropzones-single-wrapper">
         <div class="wallpaper-dropzone" id="wallpaperDropzone">
-          <input type="file" id="wallpaperEditFileInput" accept="image/png, image/jpeg, image/webp" style="display: none" />
+          <input type="file" id="wallpaperEditFileInput" accept="image/png, image/jpeg, image/webp, video/mp4, video/webm" style="display: none" />
 
           <div class="dropzone-empty" id="wallpaperDropzoneEmpty">
             <svg class="dropzone-icon" width="48" height="48" viewBox="0 0 24 24">
@@ -35,6 +35,12 @@
 
           <div class="dropzone-preview hidden" id="wallpaperDropzonePreview">
             <img id="wallpaperPreviewThumb" class="dropzone-thumb" alt="Wallpaper Preview" />
+            <div id="wallpaperPreviewVideoInfo" class="dropzone-video-info hidden">
+              <svg class="dropzone-video-icon" width="36" height="36" viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#icon-play" />
+              </svg>
+              <span id="wallpaperPreviewVideoName" class="dropzone-video-name"></span>
+            </div>
             <div class="dropzone-actions">
               <button type="button" id="editWallpaperThumbBtn" class="dropzone-action-btn edit-btn" title="Change">
                 <svg class="icon-outline" width="18" height="18" viewBox="0 0 24 24">

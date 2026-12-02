@@ -54,19 +54,22 @@
     "message": "Taustakuva"
   },
   "uploadOption": {
-    "message": "Lataa kuva"
+    "message": "Lataa"
   },
   "uploadBtnText": {
     "message": "Lataa"
   },
   "overlayLabel": {
-    "message": "Peittokuva"
+    "message": "Taustapeitto"
+  },
+  "blurLabel": {
+    "message": "Taustan sumennus"
   },
   "surfaceTintLabel": {
     "message": "Pintasävy"
   },
   "fetchingImagePlaceholder": {
-    "message": "Haetaan kuvaa osoitteesta $SOURCE$...",
+    "message": "Ladataan taustakuvaa lähteestä $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

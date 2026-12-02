@@ -10,11 +10,16 @@ import {
   updateOverlay,
   updateBlur,
   getActiveWallpaperData,
+  getWallpaperFromDB,
   setTrackedWallpaperObjectUrl,
   clearWallpaper,
   showCreditsBoot,
   hideCreditsBoot,
   isWallpaperCacheValid,
+  isVideoBlob,
+  applyVideoWallpaper,
+  removeVideoWallpaper,
+  syncWallpaperMediaRestrictions,
 } from '@/core/boot/wallpaper-render';
 import { fetchDailyWallpaper } from '@/core/lazy/providers/wallpaper-apis';
 import { showToast, hideToast } from '@/core/ui/ui-components';
@@ -56,28 +61,40 @@ export class WallpaperEngine {
 
     let targetUrl: string | null = null;
     let wallpaperId = '';
+    let isVideo = fullConfig.type === 'pixabay';
 
     try {
       if (fullConfig.source === 'local' && fullConfig.type === 'upload') {
         const { blob, key } = await getActiveWallpaperData();
         if (blob) {
+          isVideo = isVideoBlob(blob);
           targetUrl = URL.createObjectURL(blob);
           wallpaperId = key;
         }
       } else if (fullConfig.source === 'api') {
-        if (!isWallpaperCacheValid(fullConfig.type)) {
+        const cacheValid = isWallpaperCacheValid(fullConfig.type);
+        if (!cacheValid) {
           const sourceName = fullConfig.type.charAt(0).toUpperCase() + fullConfig.type.slice(1);
           let msg = (window as any).getTranslation?.('fetchingImagePlaceholder');
           if (!msg || msg === 'fetchingImagePlaceholder') {
-            msg = `Fetching ${sourceName} image...`;
+            msg = `Fetching ${sourceName} wallpaper...`;
           } else {
             msg = msg.replace(/\$SOURCE\$/g, sourceName);
           }
           showToast(msg, '/assets/icons/fetch.svg', 0);
         }
 
-        targetUrl = await fetchDailyWallpaper(fullConfig.type as any);
-        if (targetUrl) wallpaperId = targetUrl;
+        const fetchedUrl = await fetchDailyWallpaper(fullConfig.type as any);
+        if (fetchedUrl) {
+          wallpaperId = fetchedUrl;
+          if (fullConfig.type === 'pixabay') {
+            isVideo = true;
+            const cachedBlob = await getWallpaperFromDB('pixabay_daily_video');
+            targetUrl = cachedBlob ? URL.createObjectURL(cachedBlob) : fetchedUrl;
+          } else {
+            targetUrl = fetchedUrl;
+          }
+        }
       }
     } catch (err) {
       console.error('Wallpaper Engine Error:', err);
@@ -85,7 +102,13 @@ export class WallpaperEngine {
     }
 
     if (targetUrl) {
-      this.applyCinematicTransition(targetUrl, fullConfig, wallpaperId || targetUrl);
+      if (isVideo) {
+        const currentOverlay = parseFloat(localStorage.getItem('wallpaperOverlay') || String(fullConfig.overlay));
+        applyVideoWallpaper(targetUrl, currentOverlay, fullConfig.source, fullConfig.type);
+        hideToast();
+      } else {
+        this.applyCinematicTransition(targetUrl, fullConfig, wallpaperId || targetUrl);
+      }
     } else {
       clearWallpaper();
     }
@@ -99,6 +122,8 @@ export class WallpaperEngine {
       .decode()
       .catch(() => {})
       .finally(() => {
+        removeVideoWallpaper();
+        syncWallpaperMediaRestrictions(false);
         document.querySelectorAll('.wallpaper-crossfade-layer').forEach((el) => el.remove());
 
         const updateConfigOnly = () => {

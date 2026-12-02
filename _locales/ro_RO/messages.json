@@ -54,19 +54,22 @@
     "message": "Tapet"
   },
   "uploadOption": {
-    "message": "Încarcă imagine"
+    "message": "Încarcă"
   },
   "uploadBtnText": {
     "message": "Încarcă"
   },
   "overlayLabel": {
-    "message": "Suprapunere imagine"
+    "message": "Suprapunere fundal"
+  },
+  "blurLabel": {
+    "message": "Estompare fundal"
   },
   "surfaceTintLabel": {
     "message": "Nuanță suprafață"
   },
   "fetchingImagePlaceholder": {
-    "message": "Se încarcă imaginea de la $SOURCE$...",
+    "message": "Se încarcă fundalul de pe $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

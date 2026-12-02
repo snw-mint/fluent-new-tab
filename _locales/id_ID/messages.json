@@ -54,19 +54,22 @@
     "message": "Latar Belakang"
   },
   "uploadOption": {
-    "message": "Unggah Gambar"
+    "message": "Unggah"
   },
   "uploadBtnText": {
     "message": "Unggah"
   },
   "overlayLabel": {
-    "message": "Lapisan Gambar"
+    "message": "Lapisan Latar Belakang"
+  },
+  "blurLabel": {
+    "message": "Blur Latar Belakang"
   },
   "surfaceTintLabel": {
     "message": "Warna Permukaan"
   },
   "fetchingImagePlaceholder": {
-    "message": "Mengambil gambar $SOURCE$...",
+    "message": "Mengambil wallpaper dari $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

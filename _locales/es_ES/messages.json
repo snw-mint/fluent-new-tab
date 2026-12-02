@@ -51,19 +51,22 @@
     "message": "Fondo de pantalla"
   },
   "uploadOption": {
-    "message": "Subir imagen"
+    "message": "Subir"
   },
   "uploadBtnText": {
     "message": "Subir"
   },
   "overlayLabel": {
-    "message": "Superposición de imágenes"
+    "message": "Superposición de fondo"
+  },
+  "blurLabel": {
+    "message": "Desenfoque de fondo"
   },
   "surfaceTintLabel": {
     "message": "Tinte de superficie"
   },
   "fetchingImagePlaceholder": {
-    "message": "Cargando la imagen de $SOURCE$...",
+    "message": "Cargando fondo de pantalla de $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

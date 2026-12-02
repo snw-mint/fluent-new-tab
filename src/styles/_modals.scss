@@ -759,6 +759,11 @@
   margin: 0.75rem 0;
 }
 
+.wallpaper-theme-switch-row.is-disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
 .dropzones-single-wrapper {
   width: 100%;
   box-sizing: border-box;
@@ -917,6 +922,45 @@
       object-fit: cover;
       display: block;
       pointer-events: none;
+
+      &.hidden {
+        display: none !important;
+      }
+    }
+
+    .dropzone-video-info {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 1rem 3.5rem 1rem 1rem;
+      width: 100%;
+      height: 100%;
+      box-sizing: border-box;
+      text-align: center;
+      color: var(--text-color);
+
+      &.hidden {
+        display: none !important;
+      }
+
+      .dropzone-video-icon {
+        width: 2.25rem;
+        height: 2.25rem;
+        color: var(--accent-color);
+        flex-shrink: 0;
+      }
+
+      .dropzone-video-name {
+        font-size: var(--font-size-xs);
+        font-weight: 500;
+        color: var(--text-color);
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
     }
 
     .dropzone-actions {

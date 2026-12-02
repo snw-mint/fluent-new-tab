@@ -9,6 +9,8 @@ interface DropzoneElements {
   emptyState: HTMLElement | null;
   previewState: HTMLElement | null;
   previewThumb: HTMLImageElement | null;
+  videoInfo?: HTMLElement | null;
+  videoName?: HTMLElement | null;
   editThumbBtn: HTMLElement | null;
   deleteThumbBtn: HTMLElement | null;
 }
@@ -19,6 +21,35 @@ interface Slot {
   pendingFile: File | null;
   pendingDelete: boolean;
   tempUrl: string | null;
+  isVideo: boolean;
+}
+
+const ACCEPTED_VIDEO_TYPES = ['video/mp4', 'video/webm'];
+const VIDEO_FILENAME_STORAGE_KEY = 'custom_wallpaper_filename';
+
+function isAcceptedVideoFile(file: File | Blob | null): boolean {
+  return Boolean(file && ACCEPTED_VIDEO_TYPES.includes(file.type));
+}
+
+function setThemeSwitchLocked(locked: boolean): void {
+  const themeToggle = document.getElementById('toggleThemeWallpaper') as HTMLInputElement | null;
+  const switchRow = document.querySelector('.wallpaper-theme-switch-row') as HTMLElement | null;
+  const singleWrapper = document.getElementById('wallpaperSingleDropzoneWrapper');
+  const dualWrapper = document.getElementById('wallpaperDualDropzonesWrapper');
+
+  if (themeToggle) {
+    if (locked) {
+      themeToggle.checked = false;
+    }
+    themeToggle.disabled = locked;
+  }
+  if (switchRow) {
+    switchRow.classList.toggle('is-disabled', locked);
+  }
+  if (locked) {
+    dualWrapper?.classList.add('hidden');
+    singleWrapper?.classList.remove('hidden');
+  }
 }
 
 let isInitialized = false;
@@ -67,22 +98,53 @@ function setupDropzoneEvents(slot: Slot): void {
     dropzone.classList.remove('drag-over');
     if (dropzone.classList.contains('has-image')) return;
     const file = e.dataTransfer?.files?.[0];
-    if (file && file.type.startsWith('image/')) {
+    const allowsVideo = slot.key === 'custom_wallpaper';
+    if (file && (file.type.startsWith('image/') || (allowsVideo && isAcceptedVideoFile(file)))) {
       setSlotFile(slot, file);
     }
   });
 }
 
 function setSlotFile(slot: Slot, file: File): void {
+  const isVideo = slot.key === 'custom_wallpaper' && isAcceptedVideoFile(file);
+  if (slot.key !== 'custom_wallpaper' && file.type.startsWith('video/')) {
+    return;
+  }
+
   slot.pendingFile = file;
   slot.pendingDelete = false;
+  slot.isVideo = isVideo;
   if (slot.tempUrl) {
     URL.revokeObjectURL(slot.tempUrl);
+    slot.tempUrl = null;
   }
-  slot.tempUrl = URL.createObjectURL(file);
-  if (slot.elements.previewThumb) {
-    slot.elements.previewThumb.src = slot.tempUrl;
+
+  if (isVideo) {
+    if (slot.elements.previewThumb) {
+      slot.elements.previewThumb.src = '';
+      slot.elements.previewThumb.classList.add('hidden');
+    }
+    if (slot.elements.videoInfo) {
+      slot.elements.videoInfo.classList.remove('hidden');
+    }
+    if (slot.elements.videoName) {
+      slot.elements.videoName.textContent = file.name;
+    }
+    setThemeSwitchLocked(true);
+  } else {
+    slot.tempUrl = URL.createObjectURL(file);
+    if (slot.elements.videoInfo) {
+      slot.elements.videoInfo.classList.add('hidden');
+    }
+    if (slot.elements.previewThumb) {
+      slot.elements.previewThumb.classList.remove('hidden');
+      slot.elements.previewThumb.src = slot.tempUrl;
+    }
+    if (slot.key === 'custom_wallpaper') {
+      setThemeSwitchLocked(false);
+    }
   }
+
   slot.elements.emptyState?.classList.add('hidden');
   slot.elements.previewState?.classList.remove('hidden');
   slot.elements.dropzone?.classList.add('has-image');
@@ -91,15 +153,26 @@ function setSlotFile(slot: Slot, file: File): void {
 function clearSlot(slot: Slot): void {
   slot.pendingFile = null;
   slot.pendingDelete = true;
+  slot.isVideo = false;
   if (slot.tempUrl) {
     URL.revokeObjectURL(slot.tempUrl);
     slot.tempUrl = null;
   }
   if (slot.elements.previewThumb) {
     slot.elements.previewThumb.src = '';
+    slot.elements.previewThumb.classList.remove('hidden');
+  }
+  if (slot.elements.videoInfo) {
+    slot.elements.videoInfo.classList.add('hidden');
+  }
+  if (slot.elements.videoName) {
+    slot.elements.videoName.textContent = '';
   }
   if (slot.elements.fileInput) {
     slot.elements.fileInput.value = '';
+  }
+  if (slot.key === 'custom_wallpaper') {
+    setThemeSwitchLocked(false);
   }
   slot.elements.previewState?.classList.add('hidden');
   slot.elements.emptyState?.classList.remove('hidden');
@@ -113,12 +186,36 @@ async function loadSlot(slot: Slot): Promise<void> {
   }
   slot.pendingFile = null;
   slot.pendingDelete = false;
+  slot.isVideo = false;
 
   const blob = await getWallpaperFromDB(slot.key);
   if (blob) {
-    slot.tempUrl = URL.createObjectURL(blob);
-    if (slot.elements.previewThumb) {
-      slot.elements.previewThumb.src = slot.tempUrl;
+    if (slot.key === 'custom_wallpaper' && blob.type.startsWith('video/')) {
+      slot.isVideo = true;
+      if (slot.elements.previewThumb) {
+        slot.elements.previewThumb.src = '';
+        slot.elements.previewThumb.classList.add('hidden');
+      }
+      if (slot.elements.videoInfo) {
+        slot.elements.videoInfo.classList.remove('hidden');
+      }
+      if (slot.elements.videoName) {
+        const savedName =
+          (blob as File).name ||
+          localStorage.getItem(VIDEO_FILENAME_STORAGE_KEY) ||
+          (blob.type === 'video/webm' ? 'wallpaper.webm' : 'wallpaper.mp4');
+        slot.elements.videoName.textContent = savedName;
+      }
+      setThemeSwitchLocked(true);
+    } else {
+      slot.tempUrl = URL.createObjectURL(blob);
+      if (slot.elements.videoInfo) {
+        slot.elements.videoInfo.classList.add('hidden');
+      }
+      if (slot.elements.previewThumb) {
+        slot.elements.previewThumb.classList.remove('hidden');
+        slot.elements.previewThumb.src = slot.tempUrl;
+      }
     }
     slot.elements.emptyState?.classList.add('hidden');
     slot.elements.previewState?.classList.remove('hidden');
@@ -126,6 +223,10 @@ async function loadSlot(slot: Slot): Promise<void> {
   } else {
     if (slot.elements.previewThumb) {
       slot.elements.previewThumb.src = '';
+      slot.elements.previewThumb.classList.remove('hidden');
+    }
+    if (slot.elements.videoInfo) {
+      slot.elements.videoInfo.classList.add('hidden');
     }
     slot.elements.previewState?.classList.add('hidden');
     slot.elements.emptyState?.classList.remove('hidden');
@@ -198,12 +299,15 @@ function initModal(): void {
         emptyState: document.getElementById('wallpaperDropzoneEmpty'),
         previewState: document.getElementById('wallpaperDropzonePreview'),
         previewThumb: document.getElementById('wallpaperPreviewThumb') as HTMLImageElement | null,
+        videoInfo: document.getElementById('wallpaperPreviewVideoInfo'),
+        videoName: document.getElementById('wallpaperPreviewVideoName'),
         editThumbBtn: document.getElementById('editWallpaperThumbBtn'),
         deleteThumbBtn: document.getElementById('deleteWallpaperThumbBtn'),
       },
       pendingFile: null,
       pendingDelete: false,
       tempUrl: null,
+      isVideo: false,
     },
     {
       key: 'custom_wallpaper_light',
@@ -219,6 +323,7 @@ function initModal(): void {
       pendingFile: null,
       pendingDelete: false,
       tempUrl: null,
+      isVideo: false,
     },
     {
       key: 'custom_wallpaper_dark',
@@ -234,6 +339,7 @@ function initModal(): void {
       pendingFile: null,
       pendingDelete: false,
       tempUrl: null,
+      isVideo: false,
     },
   ];
 
@@ -242,7 +348,9 @@ function initModal(): void {
   }
 
   saveBtn?.addEventListener('click', async () => {
-    const isDual = themeToggle ? themeToggle.checked : false;
+    const singleSlot = slots[0];
+    const hasVideo = Boolean(singleSlot?.isVideo);
+    const isDual = !hasVideo && Boolean(themeToggle?.checked);
     localStorage.setItem('dualWallpaperEnabled', String(isDual));
 
     try {
@@ -251,8 +359,18 @@ function initModal(): void {
       for (const slot of slots) {
         if (slot.pendingFile) {
           await saveWallpaperToDB(slot.pendingFile, slot.key);
+          if (slot.key === 'custom_wallpaper') {
+            if (isAcceptedVideoFile(slot.pendingFile)) {
+              localStorage.setItem(VIDEO_FILENAME_STORAGE_KEY, slot.pendingFile.name);
+            } else {
+              localStorage.removeItem(VIDEO_FILENAME_STORAGE_KEY);
+            }
+          }
         } else if (slot.pendingDelete) {
           await deleteWallpaperFromDB(slot.key);
+          if (slot.key === 'custom_wallpaper') {
+            localStorage.removeItem(VIDEO_FILENAME_STORAGE_KEY);
+          }
         }
       }
 
@@ -267,11 +385,6 @@ function initModal(): void {
         refs.toggleWallpaper.checked = true;
       }
 
-      const autoColorBtn = document.querySelector('.color-preset-btn.auto-preset') as HTMLButtonElement | null;
-      if (autoColorBtn) {
-        autoColorBtn.disabled = false;
-      }
-
       import('@/core/ui/ui-components').then(({ setCollapsible }) => {
         if (refs.wallpaperSourceContainer) setCollapsible(refs.wallpaperSourceContainer, true, false);
         if (refs.wallpaperOverlaySetting) setCollapsible(refs.wallpaperOverlaySetting, true, false);
@@ -281,7 +394,7 @@ function initModal(): void {
         refs.wallpaperSourceSelect.value = 'upload';
         const trigger = refs.wallpaperSourceContainer?.querySelector('.fluent-select-value');
         if (trigger) {
-          trigger.textContent = (window as any).getTranslation?.('uploadOption') || 'Upload Image';
+          trigger.textContent = (window as any).getTranslation?.('uploadOption') || 'Upload';
           trigger.setAttribute('data-i18n', 'uploadOption');
         }
       }
@@ -324,6 +437,7 @@ export async function openWallpaperEditModal(): Promise<void> {
   const dualWrapper = document.getElementById('wallpaperDualDropzonesWrapper');
 
   const isDual = localStorage.getItem('dualWallpaperEnabled') === 'true';
+  setThemeSwitchLocked(false);
   if (themeToggle) {
     themeToggle.checked = isDual;
   }

@@ -54,19 +54,22 @@
     "message": "Ταπετσαρία"
   },
   "uploadOption": {
-    "message": "Μεταφόρτωση εικόνας"
+    "message": "Μεταφόρτωση"
   },
   "uploadBtnText": {
     "message": "Μεταφόρτωση"
   },
   "overlayLabel": {
-    "message": "Επικάλυψη εικόνας"
+    "message": "Επικάλυψη φόντου"
+  },
+  "blurLabel": {
+    "message": "Θάμπωμα φόντου"
   },
   "surfaceTintLabel": {
     "message": "Απόχρωση επιφάνειας"
   },
   "fetchingImagePlaceholder": {
-    "message": "Λήψη εικόνας από τη διεύθυνση $SOURCE$...",
+    "message": "Φόρτωση ταπετσαρίας από $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

@@ -54,19 +54,22 @@
     "message": "Sfondo"
   },
   "uploadOption": {
-    "message": "Carica immagine"
+    "message": "Carica"
   },
   "uploadBtnText": {
     "message": "Carica"
   },
   "overlayLabel": {
-    "message": "Sovrapposizione immagine"
+    "message": "Sovrapposizione sfondo"
+  },
+  "blurLabel": {
+    "message": "Sfocatura sfondo"
   },
   "surfaceTintLabel": {
     "message": "Tinta superficie"
   },
   "fetchingImagePlaceholder": {
-    "message": "Caricamento dell'immagine da $SOURCE$...",
+    "message": "Caricamento sfondo da $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

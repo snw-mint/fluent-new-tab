@@ -54,19 +54,22 @@
     "message": "Háttérkép"
   },
   "uploadOption": {
-    "message": "Kép feltöltése"
+    "message": "Feltöltés"
   },
   "uploadBtnText": {
     "message": "Feltöltés"
   },
   "overlayLabel": {
-    "message": "Kép átfedés"
+    "message": "Háttér átfedés"
+  },
+  "blurLabel": {
+    "message": "Háttér elmosása"
   },
   "surfaceTintLabel": {
     "message": "Felület színezése"
   },
   "fetchingImagePlaceholder": {
-    "message": "A $SOURCE$ kép betöltése...",
+    "message": "$SOURCE$ háttérkép betöltése...",
     "placeholders": {
       "source": {
         "content": "$1"

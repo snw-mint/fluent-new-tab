@@ -54,19 +54,22 @@
     "message": "Papel de parede"
   },
   "uploadOption": {
-    "message": "Upload de Imagem"
+    "message": "Upload"
   },
   "uploadBtnText": {
     "message": "Upload"
   },
   "overlayLabel": {
-    "message": "Sobreposição de imagem"
+    "message": "Sobreposição de fundo"
+  },
+  "blurLabel": {
+    "message": "Desfoque de fundo"
   },
   "surfaceTintLabel": {
     "message": "Tom da Superfície"
   },
   "fetchingImagePlaceholder": {
-    "message": "Carregando a imagem da $SOURCE$...",
+    "message": "Carregando papel de parede de $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

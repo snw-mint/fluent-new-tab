@@ -54,19 +54,22 @@
     "message": "Fond d'écran"
   },
   "uploadOption": {
-    "message": "Importer une image"
+    "message": "Importer"
   },
   "uploadBtnText": {
     "message": "Importer"
   },
   "overlayLabel": {
-    "message": "Superposition d'image"
+    "message": "Superposition d'arrière-plan"
+  },
+  "blurLabel": {
+    "message": "Flou d'arrière-plan"
   },
   "surfaceTintLabel": {
     "message": "Teinte de surface"
   },
   "fetchingImagePlaceholder": {
-    "message": "Chargement de l'image depuis $SOURCE$...",
+    "message": "Chargement du fond d'écran depuis $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

@@ -14,6 +14,120 @@ export const WALLPAPER_STORE_NAME = 'wallpapers';
 
 let dbPromise: Promise<IDBDatabase> | null = null;
 let currentWallpaperObjectUrl: string | null = null;
+let videoVisibilityBound = false;
+
+export function isVideoBlob(blob: Blob | null): boolean {
+  return Boolean(blob && blob.type.startsWith('video/'));
+}
+
+export function syncWallpaperMediaRestrictions(isVideo: boolean): void {
+  const isEnabled = localStorage.getItem('wallpaperEnabled') === 'true';
+  const activeVideo = isEnabled && isVideo;
+  localStorage.setItem('wallpaperIsVideo', String(activeVideo));
+
+  const blurRow = document.getElementById('wallpaperBlurRow');
+  const blurSlider = document.getElementById('wallpaperBlurSlider') as HTMLInputElement | null;
+  if (blurSlider) {
+    blurSlider.disabled = activeVideo;
+  }
+  if (blurRow) {
+    blurRow.classList.toggle('is-disabled', activeVideo);
+    blurRow.style.opacity = activeVideo ? '0.45' : '';
+    blurRow.style.pointerEvents = activeVideo ? 'none' : '';
+  }
+
+  if (activeVideo) {
+    updateBlur(0);
+  } else if (isEnabled) {
+    const savedBlur = parseFloat(localStorage.getItem('wallpaperBlur') || '0');
+    updateBlur(savedBlur);
+  }
+
+  const autoColorBtn = document.querySelector('.color-preset-btn.auto-preset') as HTMLButtonElement | null;
+  if (autoColorBtn) {
+    autoColorBtn.disabled = !isEnabled || activeVideo;
+    if (activeVideo && autoColorBtn.classList.contains('selected')) {
+      (document.querySelector('.color-preset-btn[data-color="#0078d4"]') as HTMLButtonElement | null)?.click();
+    }
+  }
+}
+
+export function removeVideoWallpaper(): void {
+  const existing = document.getElementById('wallpaperVideo') as HTMLVideoElement | null;
+  if (existing) {
+    existing.pause();
+    existing.removeAttribute('src');
+    existing.load();
+    existing.remove();
+  }
+  document.body?.removeAttribute('data-wallpaper-video');
+}
+
+function bindVideoVisibility(): void {
+  if (videoVisibilityBound) return;
+  videoVisibilityBound = true;
+  document.addEventListener('visibilitychange', () => {
+    const video = document.getElementById('wallpaperVideo') as HTMLVideoElement | null;
+    if (!video) return;
+    if (document.hidden || document.documentElement.classList.contains('animations-disabled')) {
+      video.pause();
+    } else {
+      video.play().catch(() => {});
+    }
+  });
+}
+
+export function applyVideoWallpaper(url: string, overlay: number, source: string, type: string): void {
+  document.documentElement.style.setProperty('--wallpaper-image', 'none');
+  document.getElementById('early-wallpaper-style')?.remove();
+  document.querySelectorAll('.wallpaper-crossfade-layer').forEach((el) => el.remove());
+
+  let video = document.getElementById('wallpaperVideo') as HTMLVideoElement | null;
+  if (!video) {
+    video = document.createElement('video');
+    video.id = 'wallpaperVideo';
+    video.className = 'wallpaper-video-layer';
+    video.autoplay = true;
+    video.loop = true;
+    video.muted = true;
+    video.playsInline = true;
+    video.preload = 'auto';
+    document.body.prepend(video);
+  }
+
+  const revealVideo = () => {
+    requestAnimationFrame(() => {
+      video.classList.add('visible');
+    });
+  };
+
+  if (video.src !== url) {
+    video.classList.remove('visible');
+    video.addEventListener('loadeddata', revealVideo, { once: true });
+    video.src = url;
+    setTrackedWallpaperObjectUrl(url);
+  } else if (video.readyState >= 2) {
+    revealVideo();
+  }
+
+  bindVideoVisibility();
+  document.body.setAttribute('data-wallpaper-active', 'true');
+  document.body.setAttribute('data-wallpaper-video', 'true');
+  updateOverlay(overlay, true);
+  syncWallpaperMediaRestrictions(true);
+
+  if (document.hidden || document.documentElement.classList.contains('animations-disabled')) {
+    video.pause();
+  } else {
+    video.play().catch(() => {});
+  }
+
+  if (source === 'api') {
+    showCreditsBoot(type);
+  } else {
+    hideCreditsBoot();
+  }
+}
 
 export function setTrackedWallpaperObjectUrl(nextUrl: string | null): void {
   if (currentWallpaperObjectUrl && currentWallpaperObjectUrl !== nextUrl) {
@@ -239,6 +353,7 @@ export function isWallpaperCacheValid(type: string): boolean {
 }
 
 export function clearWallpaper(): void {
+  removeVideoWallpaper();
   setTrackedWallpaperObjectUrl(null);
   document.documentElement.style.setProperty('--wallpaper-image', 'none');
   document.body.removeAttribute('data-wallpaper-active');
@@ -246,6 +361,7 @@ export function clearWallpaper(): void {
   if (earlyStyle) earlyStyle.remove();
   document.querySelectorAll('.wallpaper-crossfade-layer').forEach((el) => el.remove());
   updateOverlay(0, false);
+  syncWallpaperMediaRestrictions(false);
   hideCreditsBoot();
 }
 
@@ -258,6 +374,7 @@ export async function bootWallpaper(enabled: boolean, source: string, type: stri
   let url = '';
   let wallpaperId = '';
   let appliedEarly = false;
+  let isVideo = type === 'pixabay';
 
   const earlyPromise = (window as any).__earlyWallpaperPromise as
     | Promise<{ url: string; id: string } | null>
@@ -280,9 +397,12 @@ export async function bootWallpaper(enabled: boolean, source: string, type: stri
       try {
         const { blob, key } = await getActiveWallpaperData();
         if (blob) {
+          isVideo = isVideoBlob(blob);
           url = URL.createObjectURL(blob);
           wallpaperId = key;
-          setTrackedWallpaperObjectUrl(url);
+          if (!isVideo) {
+            setTrackedWallpaperObjectUrl(url);
+          }
         }
       } catch {}
     } else if (source === 'api') {
@@ -291,14 +411,28 @@ export async function bootWallpaper(enabled: boolean, source: string, type: stri
         const cached = getWallpaperCache(cacheKey);
         const today = new Date().toISOString().slice(0, 10);
         if (cached && cached.url && cached.date === today) {
-          url = cached.url;
-          wallpaperId = cached.url;
+          if (type === 'pixabay') {
+            isVideo = true;
+            const cachedBlob = await getWallpaperFromDB('pixabay_daily_video');
+            url = cachedBlob ? URL.createObjectURL(cachedBlob) : cached.url;
+            wallpaperId = cached.url;
+          } else {
+            url = cached.url;
+            wallpaperId = cached.url;
+          }
         }
       } catch {}
     }
   }
 
   if (url) {
+    if (isVideo) {
+      applyVideoWallpaper(url, overlay, source, type);
+      return;
+    }
+
+    removeVideoWallpaper();
+    syncWallpaperMediaRestrictions(false);
     updateOverlay(overlay, true);
 
     if (!appliedEarly) {

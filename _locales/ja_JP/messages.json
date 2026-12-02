@@ -54,19 +54,22 @@
     "message": "壁紙"
   },
   "uploadOption": {
-    "message": "画像をアップロード"
+    "message": "アップロード"
   },
   "uploadBtnText": {
     "message": "アップロード"
   },
   "overlayLabel": {
-    "message": "画像オーバーレイ"
+    "message": "背景オーバーレイ"
+  },
+  "blurLabel": {
+    "message": "背景のぼかし"
   },
   "surfaceTintLabel": {
     "message": "表面の色合い"
   },
   "fetchingImagePlaceholder": {
-    "message": "$SOURCE$ の画像を取得中...",
+    "message": "$SOURCE$ の壁紙を取得中...",
     "placeholders": {
       "source": {
         "content": "$1"

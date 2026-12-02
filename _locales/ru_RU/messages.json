@@ -54,19 +54,22 @@
     "message": "Обои"
   },
   "uploadOption": {
-    "message": "Загрузить изображение"
+    "message": "Загрузить"
   },
   "uploadBtnText": {
     "message": "Загрузить"
   },
   "overlayLabel": {
-    "message": "Наложение изображения"
+    "message": "Наложение фона"
+  },
+  "blurLabel": {
+    "message": "Размытие фона"
   },
   "surfaceTintLabel": {
     "message": "Оттенок поверхности"
   },
   "fetchingImagePlaceholder": {
-    "message": "Загрузка изображения с сайта $SOURCE$...",
+    "message": "Загрузка обоев из $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

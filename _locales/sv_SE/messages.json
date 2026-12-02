@@ -54,19 +54,22 @@
     "message": "Bakgrundsbild"
   },
   "uploadOption": {
-    "message": "Ladda upp bild"
+    "message": "Ladda upp"
   },
   "uploadBtnText": {
     "message": "Ladda upp"
   },
   "overlayLabel": {
-    "message": "Bildöverlägg"
+    "message": "Bakgrundsöverlägg"
+  },
+  "blurLabel": {
+    "message": "Bakgrundsoskärpa"
   },
   "surfaceTintLabel": {
     "message": "Ytfärg"
   },
   "fetchingImagePlaceholder": {
-    "message": "Hämtar bilden från $SOURCE$...",
+    "message": "Hämtar bakgrund från $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

@@ -54,19 +54,22 @@
     "message": "Hintergrundbild"
   },
   "uploadOption": {
-    "message": "Bild hochladen"
+    "message": "Hochladen"
   },
   "uploadBtnText": {
     "message": "Hochladen"
   },
   "overlayLabel": {
-    "message": "Bildüberlagerung"
+    "message": "Hintergrundüberlagerung"
+  },
+  "blurLabel": {
+    "message": "Hintergrundunschärfe"
   },
   "surfaceTintLabel": {
     "message": "Oberflächenfärbung"
   },
   "fetchingImagePlaceholder": {
-    "message": "Bild von $SOURCE$ wird geladen...",
+    "message": "Hintergrundbild von $SOURCE$ wird geladen...",
     "placeholders": {
       "source": {
         "content": "$1"

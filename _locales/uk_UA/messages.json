@@ -54,19 +54,22 @@
     "message": "Шпалери"
   },
   "uploadOption": {
-    "message": "Завантажити зображення"
+    "message": "Завантажити"
   },
   "uploadBtnText": {
     "message": "Завантажити"
   },
   "overlayLabel": {
-    "message": "Накладення зображення"
+    "message": "Накладення фону"
+  },
+  "blurLabel": {
+    "message": "Розмиття фону"
   },
   "surfaceTintLabel": {
     "message": "Відтінок поверхні"
   },
   "fetchingImagePlaceholder": {
-    "message": "Завантажується зображення з $SOURCE$...",
+    "message": "Завантаження шпалер із $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

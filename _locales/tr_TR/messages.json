@@ -54,19 +54,22 @@
     "message": "Duvar kağıdı"
   },
   "uploadOption": {
-    "message": "Resim Yükle"
+    "message": "Yükle"
   },
   "uploadBtnText": {
     "message": "Yükle"
   },
   "overlayLabel": {
-    "message": "Görüntü Kaplaması"
+    "message": "Arka Plan Kaplaması"
+  },
+  "blurLabel": {
+    "message": "Arka Plan Bulanıklığı"
   },
   "surfaceTintLabel": {
     "message": "Yüzey Tonu"
   },
   "fetchingImagePlaceholder": {
-    "message": "$SOURCE$ adresindeki resim yükleniyor...",
+    "message": "$SOURCE$ duvar kağıdı yükleniyor...",
     "placeholders": {
       "source": {
         "content": "$1"

@@ -1051,10 +1051,15 @@ export function bindReduceEffectsFeature(): void {
   const toggleDisableAnimations = document.getElementById('toggleDisableAnimations') as HTMLInputElement | null;
 
   const applyAnimationsDisabled = (disabled: boolean) => {
+    const wallpaperVideo = document.getElementById('wallpaperVideo') as HTMLVideoElement | null;
     if (disabled) {
       document.documentElement.classList.add('animations-disabled');
+      wallpaperVideo?.pause();
     } else {
       document.documentElement.classList.remove('animations-disabled');
+      if (wallpaperVideo && !document.hidden) {
+        wallpaperVideo.play().catch(() => {});
+      }
     }
   };
 
@@ -1152,8 +1157,14 @@ export function bindMainUiScaleFeature(options: any): void {
 }
 
 export function bindWallpaperFeature(options: any, getWallpaperEngine: () => Promise<any>): void {
+  const isVideoActive =
+    localStorage.getItem('wallpaperIsVideo') === 'true' || localStorage.getItem('wallpaperType') === 'pixabay';
   const autoColorBtn = document.querySelector('.color-preset-btn.auto-preset') as HTMLButtonElement | null;
-  if (autoColorBtn) autoColorBtn.disabled = !options.getWallpaperEnabled();
+  if (autoColorBtn) autoColorBtn.disabled = !options.getWallpaperEnabled() || isVideoActive;
+
+  import('@/core/boot/wallpaper-render').then(({ syncWallpaperMediaRestrictions }) => {
+    syncWallpaperMediaRestrictions(isVideoActive);
+  });
 
   if (refs.toggleWallpaper) {
     const isWallpaperEnabled = localStorage.getItem('wallpaperEnabled') === 'true';
@@ -1229,7 +1240,9 @@ export function bindWallpaperFeature(options: any, getWallpaperEngine: () => Pro
               ? 'Unsplash API'
               : type === 'pexels'
                 ? 'Pexels API'
-                : 'Wikimedia';
+                : type === 'pixabay'
+                  ? 'Pixabay Video API'
+                  : 'Wikimedia';
         import('@/core/ui/ui-components').then(({ requestFeaturePermissionUI }) => {
           requestFeaturePermissionUI(
             type as any,

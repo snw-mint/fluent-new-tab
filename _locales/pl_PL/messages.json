@@ -54,19 +54,22 @@
     "message": "Tapeta"
   },
   "uploadOption": {
-    "message": "Prześlij obraz"
+    "message": "Prześlij"
   },
   "uploadBtnText": {
     "message": "Prześlij"
   },
   "overlayLabel": {
-    "message": "Nakładka obrazu"
+    "message": "Nakładka tła"
+  },
+  "blurLabel": {
+    "message": "Rozmycie tła"
   },
   "surfaceTintLabel": {
     "message": "Odcień powierzchni"
   },
   "fetchingImagePlaceholder": {
-    "message": "Pobieranie obrazu z adresu $SOURCE$...",
+    "message": "Pobieranie tapety z $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

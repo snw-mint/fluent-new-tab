@@ -54,19 +54,22 @@
     "message": "Baggrund"
   },
   "uploadOption": {
-    "message": "Upload billede"
+    "message": "Upload"
   },
   "uploadBtnText": {
     "message": "Upload"
   },
   "overlayLabel": {
-    "message": "Billedoverlejring"
+    "message": "Baggrundsoverlejring"
+  },
+  "blurLabel": {
+    "message": "Baggrundssløring"
   },
   "surfaceTintLabel": {
     "message": "Overfladefarve"
   },
   "fetchingImagePlaceholder": {
-    "message": "Henter billedet fra $SOURCE$...",
+    "message": "Henter baggrund fra $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

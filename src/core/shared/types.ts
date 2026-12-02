@@ -73,12 +73,13 @@ export interface WallpaperCacheEntry {
   credit?: string;
   creditUrl?: string;
   creditHtml?: string;
+  isVideo?: boolean;
 }
 
 export type ThemeMode = 'light' | 'dark' | 'auto';
 export type WeatherUnit = 'c' | 'f';
 export type WallpaperSource = 'local' | 'api';
-export type WallpaperType = 'upload' | 'bing' | 'wikimedia' | 'unsplash' | 'pexels';
+export type WallpaperType = 'upload' | 'bing' | 'wikimedia' | 'unsplash' | 'pexels' | 'pixabay';
 
 export interface FeedItem {
   title: string;

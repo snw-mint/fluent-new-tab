@@ -54,19 +54,22 @@
     "message": "Tapeta"
   },
   "uploadOption": {
-    "message": "Nahrát obrázek"
+    "message": "Nahrát"
   },
   "uploadBtnText": {
     "message": "Nahrát"
   },
   "overlayLabel": {
-    "message": "Překrytí obrázku"
+    "message": "Překrytí pozadí"
+  },
+  "blurLabel": {
+    "message": "Rozmazání pozadí"
   },
   "surfaceTintLabel": {
     "message": "Odstín povrchu"
   },
   "fetchingImagePlaceholder": {
-    "message": "Načítání obrázku z adresy $SOURCE$...",
+    "message": "Načítání tapety z $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

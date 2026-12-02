@@ -54,19 +54,22 @@
     "message": "Hình nền"
   },
   "uploadOption": {
-    "message": "Tải ảnh lên"
+    "message": "Tải lên"
   },
   "uploadBtnText": {
     "message": "Tải lên"
   },
   "overlayLabel": {
-    "message": "Lớp phủ hình ảnh"
+    "message": "Lớp phủ nền"
+  },
+  "blurLabel": {
+    "message": "Làm mờ nền"
   },
   "surfaceTintLabel": {
     "message": "Màu bề mặt"
   },
   "fetchingImagePlaceholder": {
-    "message": "Đang tải hình ảnh từ $SOURCE$...",
+    "message": "Đang tải hình nền từ $SOURCE$...",
     "placeholders": {
       "source": {
         "content": "$1"

@@ -54,19 +54,22 @@
     "message": "Wallpaper"
   },
   "uploadOption": {
-    "message": "Upload Image"
+    "message": "Upload"
   },
   "uploadBtnText": {
     "message": "Upload"
   },
   "overlayLabel": {
-    "message": "Image Overlay"
+    "message": "Background Overlay"
+  },
+  "blurLabel": {
+    "message": "Background Blur"
   },
   "surfaceTintLabel": {
     "message": "Surface Tint"
   },
   "fetchingImagePlaceholder": {
-    "message": "Fetching $SOURCE$ image...",
+    "message": "Fetching $SOURCE$ wallpaper...",
     "placeholders": {
       "source": {
         "content": "$1"

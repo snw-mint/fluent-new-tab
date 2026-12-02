@@ -54,19 +54,22 @@
     "message": "배경화면"
   },
   "uploadOption": {
-    "message": "이미지 업로드"
+    "message": "업로드"
   },
   "uploadBtnText": {
     "message": "업로드"
   },
   "overlayLabel": {
-    "message": "이미지 오버레이"
+    "message": "배경 오버레이"
+  },
+  "blurLabel": {
+    "message": "배경 흐림"
   },
   "surfaceTintLabel": {
     "message": "표면 색조"
   },
   "fetchingImagePlaceholder": {
-    "message": "$SOURCE$ 이미지 불러오는 중...",
+    "message": "$SOURCE$ 배경화면 불러오는 중...",
     "placeholders": {
       "source": {
         "content": "$1"

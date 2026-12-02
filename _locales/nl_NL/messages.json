@@ -54,19 +54,22 @@
     "message": "Achtergrond"
   },
   "uploadOption": {
-    "message": "Afbeelding uploaden"
+    "message": "Uploaden"
   },
   "uploadBtnText": {
     "message": "Uploaden"
   },
   "overlayLabel": {
-    "message": "Afbeeldingsoverlay"
+    "message": "Achtergrondoverlay"
+  },
+  "blurLabel": {
+    "message": "Achtergrondvervaging"
   },
   "surfaceTintLabel": {
     "message": "Oppervlaktetint"
   },
   "fetchingImagePlaceholder": {
-    "message": "Afbeelding ophalen van $SOURCE$...",
+    "message": "Achtergrond van $SOURCE$ ophalen...",
     "placeholders": {
       "source": {
         "content": "$1"

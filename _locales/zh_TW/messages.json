@@ -54,19 +54,22 @@
     "message": "桌布"
   },
   "uploadOption": {
-    "message": "上傳圖片"
+    "message": "上傳"
   },
   "uploadBtnText": {
     "message": "上傳"
   },
   "overlayLabel": {
-    "message": "影像疊加"
+    "message": "背景疊加"
+  },
+  "blurLabel": {
+    "message": "背景模糊"
   },
   "surfaceTintLabel": {
     "message": "表面色調"
   },
   "fetchingImagePlaceholder": {
-    "message": "正在載入 $SOURCE$ 圖片...",
+    "message": "正在取得 $SOURCE$ 桌布...",
     "placeholders": {
       "source": {
         "content": "$1"

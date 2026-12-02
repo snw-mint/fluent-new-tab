@@ -133,6 +133,42 @@ export async function fetchDailyWallpaper(source: WallpaperType): Promise<string
         creditText = `Pexels: ${photo?.photographer || 'Photographer'}`;
         creditUrl = photo?.url || 'https://pexels.com/';
       }
+    } else if (source === 'pixabay') {
+      const url = 'https://pixabay.snw-mint.workers.dev/videos/random';
+      const res = await fetch(url);
+      if (!res.ok) {
+        throw new Error(`Pixabay Worker Error: ${res.status}`);
+      }
+      const data = await res.json();
+      const videoUrl = data?.videoUrl || data?.videos?.large?.url || data?.videos?.medium?.url || '';
+
+      if (videoUrl) {
+        const authorName = data?.user || 'Creator';
+        const pageUrl = data?.pageURL || 'https://pixabay.com/';
+
+        creditHtml = `Video by <a href="${pageUrl}" target="_blank" class="wallpaper-credit-link" style="color: inherit; text-decoration: none; pointer-events: auto;">${authorName}</a> on <a href="https://pixabay.com/" target="_blank" class="wallpaper-credit-link" style="color: inherit; text-decoration: none; pointer-events: auto;">Pixabay</a>`;
+        creditText = `Video by ${authorName} on Pixabay`;
+        creditUrl = pageUrl;
+
+        try {
+          const videoRes = await fetch(videoUrl);
+          if (videoRes.ok) {
+            const videoBlob = await videoRes.blob();
+            const { saveWallpaperToDB } = await import('@/core/lazy/wallpaper-storage');
+            await saveWallpaperToDB(videoBlob, 'pixabay_daily_video');
+          }
+        } catch {}
+
+        setWallpaperCache(cacheKey, {
+          url: videoUrl,
+          date: today,
+          credit: creditText,
+          creditUrl: creditUrl,
+          creditHtml,
+          isVideo: true,
+        });
+        return videoUrl;
+      }
     }
 
     if (imageUrl) {
