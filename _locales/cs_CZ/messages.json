@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "V závislosti na zařízení mohou tapety s výjimečně vysokým poměrem stran nebo velmi velkými soubory způsobit pomalejší načítání rozšíření."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Chyba úložiště"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Nepodařilo se uložit tapetu do IndexedDB. Úložiště prohlížeče může být plné nebo omezené."
+  },
   "searchEngineTip": {
     "message": "Zde můžete změnit vyhledávač"
   },

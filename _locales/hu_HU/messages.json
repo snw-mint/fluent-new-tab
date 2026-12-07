@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Eszköztől függően a kivételesen nagy képarányú vagy nagyon nagy fájlméretű háttérképek lassabb kiterjesztési betöltési időt eredményezhetnek."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Tárhelyhiba"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Nem sikerült menteni a háttérképet az IndexedDB-be. A böngésző tárhelye megtelt vagy korlátozott lehet."
+  },
   "searchEngineTip": {
     "message": "Itt tudod megváltoztatni a keresőt"
   },

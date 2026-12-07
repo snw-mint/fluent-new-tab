@@ -712,6 +712,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "기기에 따라 종횡비가 매우 높거나 파일 크기가 매우 큰 배경화면의 경우 확장 프로그램 로딩 시간이 느려질 수 있습니다."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "저장소 오류"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "배경화면을 IndexedDB에 저장하지 못했습니다. 브라우저 저장 공간이 가득 찼거나 제한되어 있을 수 있습니다."
+  },
   "searchEngineTip": {
     "message": "여기에서 검색 엔진을 변경할 수 있습니다."
   },

@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Tergantung pada perangkat, wallpaper dengan rasio aspek sangat tinggi atau ukuran berkas yang besar dapat memperlambat waktu pemuatan ekstensi."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Kesalahan Penyimpanan"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Gagal menyimpan wallpaper ke IndexedDB. Penyimpanan browser Anda mungkin penuh atau dibatasi."
+  },
   "searchEngineTip": {
     "message": "Anda dapat mengubah mesin pencari di sini"
   },

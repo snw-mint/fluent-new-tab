@@ -751,6 +751,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Depending on the device, wallpapers with exceptionally high aspect ratios or very large file sizes may result in slower extension loading times."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Storage Error"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Failed to save the wallpaper in IndexedDB. Your browser storage might be full or restricted."
+  },
   "readRecommendations": {
     "message": "Read recommendations"
   },

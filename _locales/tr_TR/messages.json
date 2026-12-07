@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Cihaza bağlı olarak, son derece yüksek en-boy oranlarına veya çok büyük dosya boyutlarına sahip duvar kağıtları, uzantıların yüklenme sürelerinin yavaşlamasına neden olabilir."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Depolama Hatası"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Duvar kağıdı IndexedDB'ye kaydedilemedi. Tarayıcı depolama alanınız dolu veya kısıtlı olabilir."
+  },
   "searchEngineTip": {
     "message": "Arama motorunu buradan değiştirebilirsiniz"
   },

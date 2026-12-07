@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Afhængigt af enheden kan tapeter med usædvanligt høje billedformater eller meget store filstørrelser resultere i langsommere indlæsningstider for udvidelsen."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Lagerfejl"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Kunne ikke gemme baggrunden i IndexedDB. Din browsers lagerplads er muligvis fuld eller begrænset."
+  },
   "searchEngineTip": {
     "message": "Du kan ændre søgemaskinen her"
   },

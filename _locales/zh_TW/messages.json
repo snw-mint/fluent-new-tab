@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "根據裝置的不同，具有極高寬高比或非常大檔案大小的桌布可能會導致擴充載入時間變慢。"
   },
+  "wallpaperDbErrorTitle": {
+    "message": "儲存空間錯誤"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "無法將桌布儲存至 IndexedDB。您的瀏覽器儲存空間可能已滿或受到限制。"
+  },
   "searchEngineTip": {
     "message": "您可以在這裡更改搜尋引擎"
   },

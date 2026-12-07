@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Abhängig vom Gerät können Hintergrundbilder mit außergewöhnlich hohen Seitenverhältnissen oder sehr großen Dateigrößen zu langsameren Ladezeiten der Erweiterung führen."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Speicherfehler"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Das Hintergrundbild konnte nicht in IndexedDB gespeichert werden. Der Browserspeicher ist möglicherweise voll oder eingeschränkt."
+  },
   "searchEngineTip": {
     "message": "Hier können Sie die Suchmaschine ändern"
   },

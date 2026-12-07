@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Laitteesta riippuen taustakuvat, joissa on poikkeuksellisen suuri kuvasuhde tai erittäin suuri tiedostokoko, voivat hidastaa laajennusten latausaikoja."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Tallennusvirhe"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Taustakuvan tallentaminen IndexedDB:hen epäonnistui. Selaimen tallennustila voi olla täynnä tai rajoitettu."
+  },
   "searchEngineTip": {
     "message": "Voit vaihtaa hakukonetta tästä"
   },

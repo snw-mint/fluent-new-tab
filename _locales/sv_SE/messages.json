@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Beroende på enhet kan bakgrundsbilder med exceptionellt höga bildförhållanden eller mycket stora filstorlekar resultera i långsammare laddningstider för tillägg."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Lagringsfel"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Det gick inte att spara bakgrundsbilden i IndexedDB. Webbläsarens lagring kan vara full eller begränsad."
+  },
   "searchEngineTip": {
     "message": "Du kan ändra sökmotor här"
   },

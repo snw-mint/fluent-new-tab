@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "根据设备的不同，具有极高宽高比或非常大文件大小的壁纸可能会导致扩展加载时间变慢。"
   },
+  "wallpaperDbErrorTitle": {
+    "message": "存储错误"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "无法将壁纸保存到 IndexedDB。您的浏览器存储空间可能已满或受到限制。"
+  },
   "searchEngineTip": {
     "message": "您可以在这里更改搜索引擎"
   },

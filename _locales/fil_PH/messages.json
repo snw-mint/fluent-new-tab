@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Depende sa device, ang mga wallpaper na may napakataas na aspect ratio o napakalaking laki ng file ay maaaring magresulta sa mas mabagal na paglo-load ng extension."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Error sa Storage"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Nabigong i-save ang wallpaper sa IndexedDB. Maaaring puno o limitado ang storage ng iyong browser."
+  },
   "searchEngineTip": {
     "message": "Maaari mong baguhin ang search engine dito"
   },

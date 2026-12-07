@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "În funcție de dispozitiv, imaginile de fundal cu rapoarte de aspect excepțional de mari sau cu dimensiuni foarte mari ale fișierelor pot duce la timpi de încărcare a extensiilor mai lenți."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Eroare de stocare"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Nu s-a putut salva imaginea de fundal în IndexedDB. Spațiul de stocare al browserului poate fi plin sau restricționat."
+  },
   "searchEngineTip": {
     "message": "Puteți schimba motorul de căutare aici"
   },

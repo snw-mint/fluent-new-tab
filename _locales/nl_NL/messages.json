@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Afhankelijk van het apparaat kunnen achtergronden met uitzonderlijk hoge beeldverhoudingen of zeer grote bestandsgroottes resulteren in langzamere laadtijden van de extensie."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Opslagfout"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Kan de achtergrond niet opslaan in IndexedDB. De opslag van je browser is mogelijk vol of beperkt."
+  },
   "searchEngineTip": {
     "message": "Hier kunt u de zoekmachine wijzigen"
   },

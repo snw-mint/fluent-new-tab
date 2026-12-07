@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Selon l'appareil, les fonds d'écran avec des formats d'image exceptionnellement élevés ou des fichiers de très grande taille peuvent entraîner des temps de chargement d'extension plus lents."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Erreur de stockage"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Échec de l'enregistrement du fond d'écran dans IndexedDB. Le stockage de votre navigateur est peut-être plein ou restreint."
+  },
   "searchEngineTip": {
     "message": "Vous pouvez changer de moteur de recherche ici"
   },

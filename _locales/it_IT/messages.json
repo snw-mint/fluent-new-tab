@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "A seconda del dispositivo, gli sfondi con proporzioni eccezionalmente elevate o dimensioni di file molto grandi potrebbero comportare tempi di caricamento delle estensioni più lenti."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Errore di archiviazione"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Impossibile salvare lo sfondo in IndexedDB. Lo spazio di archiviazione del browser potrebbe essere pieno o limitato."
+  },
   "searchEngineTip": {
     "message": "Puoi cambiare il motore di ricerca qui"
   },

@@ -751,6 +751,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "Dependendo do dispositivo, papéis de parede com proporções excepcionalmente altas ou tamanhos de arquivo muito grandes podem resultar em tempos de carregamento de extensão mais lentos."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Erro de Armazenamento"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Falha ao salvar o papel de parede no IndexedDB. O armazenamento do navegador pode estar cheio ou restrito."
+  },
   "readRecommendations": {
     "message": "Ler recomendações"
   },

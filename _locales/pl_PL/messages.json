@@ -706,6 +706,12 @@
   "wallpaperUploadWarningDesc": {
     "message": "W zależności od urządzenia tapety o wyjątkowo wysokich proporcjach lub bardzo dużych rozmiarach plików mogą powodować wolniejsze ładowanie rozszerzenia."
   },
+  "wallpaperDbErrorTitle": {
+    "message": "Błąd pamięci"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "Nie udało się zapisać tapety w IndexedDB. Pamięć przeglądarki może być pełna lub ograniczona."
+  },
   "searchEngineTip": {
     "message": "Tutaj możesz zmienić wyszukiwarkę"
   },
