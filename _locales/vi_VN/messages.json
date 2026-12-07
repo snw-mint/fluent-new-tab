@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Ngày trong tuần"
   },
+  "timeFormatLabel": {
+    "message": "Định dạng giờ"
+  },
+  "timeFormat24": {
+    "message": "24 giờ"
+  },
+  "timeFormat24Sec": {
+    "message": "24 giờ có giây"
+  },
+  "timeFormat12": {
+    "message": "12 giờ"
+  },
+  "timeFormat12Sec": {
+    "message": "12 giờ có giây"
+  },
+  "timeFormatCustom": {
+    "message": "Tùy chỉnh"
+  },
+  "customPatternLabel": {
+    "message": "Mẫu tùy chỉnh"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Múi giờ"
+  },
+  "timezonePlaceholder": {
+    "message": "Giờ địa phương trên máy tính"
+  },
   "weekday_0": {
     "message": "Chủ nhật"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Dự báo chất lượng không khí kém (AQI: $VALUE$)."
+  },
   "searchTitle": {
     "message": "Tìm kiếm"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Hãy giúp dự án luôn được cập nhật."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Tài liệu"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Tìm hiểu cách sử dụng Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Lưới đã đầy"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Kéo hình ảnh hoặc video vào đây hoặc"
   },
+  "readRecommendations": {
+    "message": "Đọc khuyến nghị"
+  },
   "searchEngineTip": {
     "message": "Bạn có thể thay đổi công cụ tìm kiếm tại đây"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Bạn có thể thay đổi nhà cung cấp AI tại đây"
+  },
+  "feedTitle": {
+    "message": "Bảng tin"
+  },
+  "feedModeMinimal": {
+    "message": "Tối giản"
+  },
+  "feedModeExpanded": {
+    "message": "Mở rộng"
+  },
+  "feedModeHidden": {
+    "message": "Ẩn"
+  },
+  "feedRssTitle": {
+    "message": "Chỉnh sửa bảng tin"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL RSS hoặc ATOM"
+  },
+  "feedAddField": {
+    "message": "Thêm trường"
+  },
+  "feedEmptyTitle": {
+    "message": "Không có mục bảng tin nào"
+  },
+  "feedEmptyDesc": {
+    "message": "Mở Cài đặt > Bảng tin > Chỉnh sửa RSS để cấu hình nguồn tin."
+  },
+  "feedAll": {
+    "message": "Tất cả"
+  },
+  "feedErrorTitle": {
+    "message": "Lỗi bảng tin"
+  },
+  "feedErrorDesc": {
+    "message": "Không thể tải hoặc phân tích nguồn cấp RSS. Vui lòng kiểm tra URL."
+  },
+  "btnUndo": {
+    "message": "Hoàn tác"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Mời tôi một ly cà phê"
+  },
+  "discussionsTitle": {
+    "message": "Thảo luận"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Tách hình nền theo chủ đề"
   }
 }

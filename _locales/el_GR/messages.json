@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Καθημερινή"
   },
+  "timeFormatLabel": {
+    "message": "Μορφή ώρας"
+  },
+  "timeFormat24": {
+    "message": "24 ώρες"
+  },
+  "timeFormat24Sec": {
+    "message": "24 ώρες με δευτερόλεπτα"
+  },
+  "timeFormat12": {
+    "message": "12 ώρες"
+  },
+  "timeFormat12Sec": {
+    "message": "12 ώρες με δευτερόλεπτα"
+  },
+  "timeFormatCustom": {
+    "message": "Προσαρμοσμένη"
+  },
+  "customPatternLabel": {
+    "message": "Προσαρμοσμένο μοτίβο"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Ζώνη ώρας"
+  },
+  "timezonePlaceholder": {
+    "message": "Τοπική ώρα υπολογιστή"
+  },
   "weekday_0": {
     "message": "Κυριακή"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Αναμένεται κακή ποιότητα αέρα (AQI: $VALUE$)."
+  },
   "searchTitle": {
     "message": "Αναζήτηση"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Βοηθήστε μας να διατηρούμε το έργο ενημερωμένο."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Τεκμηρίωση"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Μάθετε πώς να χρησιμοποιείτε το Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Το πλέγμα είναι γεμάτο"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Σύρετε μια εικόνα ή ένα βίντεο εδώ ή"
   },
+  "readRecommendations": {
+    "message": "Διαβάστε τις προτάσεις"
+  },
   "searchEngineTip": {
     "message": "Μπορείτε να αλλάξετε τη μηχανή αναζήτησης εδώ"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Μπορείτε να αλλάξετε τον πάροχο AI εδώ"
+  },
+  "feedTitle": {
+    "message": "Ροή"
+  },
+  "feedModeMinimal": {
+    "message": "Ελάχιστη"
+  },
+  "feedModeExpanded": {
+    "message": "Εκτεταμένη"
+  },
+  "feedModeHidden": {
+    "message": "Κρυφή"
+  },
+  "feedRssTitle": {
+    "message": "Επεξεργασία ροών"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL RSS ή ATOM"
+  },
+  "feedAddField": {
+    "message": "Προσθήκη πεδίου"
+  },
+  "feedEmptyTitle": {
+    "message": "Δεν υπάρχουν διαθέσιμα στοιχεία ροής"
+  },
+  "feedEmptyDesc": {
+    "message": "Ανοίξτε Ρυθμίσεις > Ροή > Επεξεργασία RSS για να ρυθμίσετε τις πηγές σας."
+  },
+  "feedAll": {
+    "message": "Όλα"
+  },
+  "feedErrorTitle": {
+    "message": "Σφάλμα ροής"
+  },
+  "feedErrorDesc": {
+    "message": "Αποτυχία ανάκτησης ή ανάλυσης της ροής RSS. Ελέγξτε το URL."
+  },
+  "btnUndo": {
+    "message": "Αναίρεση"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Κέρασε έναν καφέ"
+  },
+  "discussionsTitle": {
+    "message": "Συζητήσεις"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Ξεχωριστή ταπετσαρία ανά θέμα"
   }
 }

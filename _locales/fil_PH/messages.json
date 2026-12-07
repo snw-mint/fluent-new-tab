@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Weekday"
   },
+  "timeFormatLabel": {
+    "message": "Format ng oras"
+  },
+  "timeFormat24": {
+    "message": "24 na oras"
+  },
+  "timeFormat24Sec": {
+    "message": "24 na oras na may segundo"
+  },
+  "timeFormat12": {
+    "message": "12 oras"
+  },
+  "timeFormat12Sec": {
+    "message": "12 oras na may segundo"
+  },
+  "timeFormatCustom": {
+    "message": "Custom"
+  },
+  "customPatternLabel": {
+    "message": "Custom na pattern"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Timezone"
+  },
+  "timezonePlaceholder": {
+    "message": "Lokal na oras ng PC"
+  },
   "weekday_0": {
     "message": "Sunday"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Inaasahan ang masamang kalidad ng hangin (AQI: $VALUE$)."
+  },
   "searchTitle": {
     "message": "Search"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Help keep the project updated."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Dokumentasyon"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Alamin kung paano gamitin ang Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Puno na ang Grid"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "I-drag ang larawan o video rito o"
   },
+  "readRecommendations": {
+    "message": "Basahin ang mga rekomendasyon"
+  },
   "searchEngineTip": {
     "message": "Maaari mong baguhin ang search engine dito"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Mababago mo ang provider ng AI dito"
+  },
+  "feedTitle": {
+    "message": "Feed"
+  },
+  "feedModeMinimal": {
+    "message": "Minimal"
+  },
+  "feedModeExpanded": {
+    "message": "Pinalawak"
+  },
+  "feedModeHidden": {
+    "message": "Nakatago"
+  },
+  "feedRssTitle": {
+    "message": "I-edit ang mga Feed"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS o ATOM URL"
+  },
+  "feedAddField": {
+    "message": "Magdagdag ng field"
+  },
+  "feedEmptyTitle": {
+    "message": "Walang available na item sa feed"
+  },
+  "feedEmptyDesc": {
+    "message": "Buksan ang Mga Setting > Feed > I-edit ang RSS upang i-configure ang iyong mga source."
+  },
+  "feedAll": {
+    "message": "Lahat"
+  },
+  "feedErrorTitle": {
+    "message": "Error sa Feed"
+  },
+  "feedErrorDesc": {
+    "message": "Nabigong kunin o i-parse ang RSS feed. Pakisuri ang URL."
+  },
+  "btnUndo": {
+    "message": "I-undo"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Ilibre ako ng kape"
+  },
+  "discussionsTitle": {
+    "message": "Mga Talakayan"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Paghiwalayin ang wallpaper ayon sa tema"
   }
 }

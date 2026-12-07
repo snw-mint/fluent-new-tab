@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Hafta içi"
   },
+  "timeFormatLabel": {
+    "message": "Saat biçimi"
+  },
+  "timeFormat24": {
+    "message": "24 saat"
+  },
+  "timeFormat24Sec": {
+    "message": "Saniyeli 24 saat"
+  },
+  "timeFormat12": {
+    "message": "12 saat"
+  },
+  "timeFormat12Sec": {
+    "message": "Saniyeli 12 saat"
+  },
+  "timeFormatCustom": {
+    "message": "Özel"
+  },
+  "customPatternLabel": {
+    "message": "Özel desen"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Saat dilimi"
+  },
+  "timezonePlaceholder": {
+    "message": "Yerel bilgisayar saati"
+  },
   "weekday_0": {
     "message": "Pazar"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Kötü hava kalitesi (AQI: $VALUE$) bekleniyor."
+  },
   "searchTitle": {
     "message": "Arama"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Projenin güncel kalmasına yardımcı olun."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Belgeler"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Fluent New Tab kullanımını öğrenin."
+  },
   "gridFullTitle": {
     "message": "Izgara Dolu"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Bir görsel veya video buraya sürükleyin veya"
   },
+  "readRecommendations": {
+    "message": "Önerileri oku"
+  },
   "searchEngineTip": {
     "message": "Arama motorunu buradan değiştirebilirsiniz"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Yapay zeka sağlayıcısını buradan değiştirebilirsiniz"
+  },
+  "feedTitle": {
+    "message": "Akış"
+  },
+  "feedModeMinimal": {
+    "message": "Minimal"
+  },
+  "feedModeExpanded": {
+    "message": "Genişletilmiş"
+  },
+  "feedModeHidden": {
+    "message": "Gizli"
+  },
+  "feedRssTitle": {
+    "message": "Akışları Düzenle"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS veya ATOM URL"
+  },
+  "feedAddField": {
+    "message": "Alan ekle"
+  },
+  "feedEmptyTitle": {
+    "message": "Kullanılabilir akış öğesi yok"
+  },
+  "feedEmptyDesc": {
+    "message": "Kaynaklarınızı yapılandırmak için Ayarlar > Akış > RSS Düzenle yolunu açın."
+  },
+  "feedAll": {
+    "message": "Tümü"
+  },
+  "feedErrorTitle": {
+    "message": "Akış Hatası"
+  },
+  "feedErrorDesc": {
+    "message": "RSS akışı alınamadı veya ayrıştırılamadı. Lütfen URL adresini kontrol edin."
+  },
+  "btnUndo": {
+    "message": "Geri Al"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Bana bir kahve ısmarla"
+  },
+  "discussionsTitle": {
+    "message": "Tartışmalar"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Temaya göre ayrı duvar kağıdı"
   }
 }

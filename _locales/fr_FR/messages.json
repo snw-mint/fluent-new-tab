@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Jour de la semaine"
   },
+  "timeFormatLabel": {
+    "message": "Format de l'heure"
+  },
+  "timeFormat24": {
+    "message": "24 heures"
+  },
+  "timeFormat24Sec": {
+    "message": "24 heures avec secondes"
+  },
+  "timeFormat12": {
+    "message": "12 heures"
+  },
+  "timeFormat12Sec": {
+    "message": "12 heures avec secondes"
+  },
+  "timeFormatCustom": {
+    "message": "Personnalisé"
+  },
+  "customPatternLabel": {
+    "message": "Modèle personnalisé"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Fuseau horaire"
+  },
+  "timezonePlaceholder": {
+    "message": "Heure locale du PC"
+  },
   "weekday_0": {
     "message": "Dimanche"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Mauvaise qualité de l'air (IQA : $VALUE$) prévue."
+  },
   "searchTitle": {
     "message": "Rechercher"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Aidez-nous à maintenir ce projet à jour."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Documentation"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Apprenez à utiliser Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "La grille est pleine"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Glissez une image ou une vidéo ici ou"
   },
+  "readRecommendations": {
+    "message": "Lire les recommandations"
+  },
   "searchEngineTip": {
     "message": "Vous pouvez changer de moteur de recherche ici"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Vous pouvez changer le fournisseur d'IA ici"
+  },
+  "feedTitle": {
+    "message": "Flux"
+  },
+  "feedModeMinimal": {
+    "message": "Minimal"
+  },
+  "feedModeExpanded": {
+    "message": "Étendu"
+  },
+  "feedModeHidden": {
+    "message": "Masqué"
+  },
+  "feedRssTitle": {
+    "message": "Modifier les flux"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL RSS ou ATOM"
+  },
+  "feedAddField": {
+    "message": "Ajouter un champ"
+  },
+  "feedEmptyTitle": {
+    "message": "Aucun élément de flux disponible"
+  },
+  "feedEmptyDesc": {
+    "message": "Ouvrez Paramètres > Flux > Modifier RSS pour configurer vos sources."
+  },
+  "feedAll": {
+    "message": "Tout"
+  },
+  "feedErrorTitle": {
+    "message": "Erreur de flux"
+  },
+  "feedErrorDesc": {
+    "message": "Impossible de récupérer ou d'analyser le flux RSS. Veuillez vérifier l'URL."
+  },
+  "btnUndo": {
+    "message": "Annuler"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Offrez-moi un café"
+  },
+  "discussionsTitle": {
+    "message": "Discussions"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Séparer le fond d'écran par thème"
   }
 }

@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Wochentag"
   },
+  "timeFormatLabel": {
+    "message": "Zeitformat"
+  },
+  "timeFormat24": {
+    "message": "24 Stunden"
+  },
+  "timeFormat24Sec": {
+    "message": "24 Stunden mit Sekunden"
+  },
+  "timeFormat12": {
+    "message": "12 Stunden"
+  },
+  "timeFormat12Sec": {
+    "message": "12 Stunden mit Sekunden"
+  },
+  "timeFormatCustom": {
+    "message": "Benutzerdefiniert"
+  },
+  "customPatternLabel": {
+    "message": "Benutzerdefiniertes Muster"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Zeitzone"
+  },
+  "timezonePlaceholder": {
+    "message": "Lokale PC-Zeit"
+  },
   "weekday_0": {
     "message": "Sonntag"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Schlechte Luftqualität (AQI: $VALUE$) erwartet."
+  },
   "searchTitle": {
     "message": "Suche"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Helfen Sie mit, das Projekt auf dem neuesten Stand zu halten."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Dokumentation"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Erfahren Sie, wie Sie Fluent New Tab verwenden."
+  },
   "gridFullTitle": {
     "message": "Raster ist voll"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Bild oder Video hierher ziehen oder"
   },
+  "readRecommendations": {
+    "message": "Empfehlungen lesen"
+  },
   "searchEngineTip": {
     "message": "Hier können Sie die Suchmaschine ändern"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Sie können den KI-Anbieter hier ändern"
+  },
+  "feedTitle": {
+    "message": "Feed"
+  },
+  "feedModeMinimal": {
+    "message": "Minimal"
+  },
+  "feedModeExpanded": {
+    "message": "Erweitert"
+  },
+  "feedModeHidden": {
+    "message": "Ausgeblendet"
+  },
+  "feedRssTitle": {
+    "message": "Feeds bearbeiten"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS- oder ATOM-URL"
+  },
+  "feedAddField": {
+    "message": "Feld hinzufügen"
+  },
+  "feedEmptyTitle": {
+    "message": "Keine Feed-Einträge verfügbar"
+  },
+  "feedEmptyDesc": {
+    "message": "Öffnen Sie Einstellungen > Feed > RSS bearbeiten, um Ihre Quellen einzurichten."
+  },
+  "feedAll": {
+    "message": "Alle"
+  },
+  "feedErrorTitle": {
+    "message": "Feed-Fehler"
+  },
+  "feedErrorDesc": {
+    "message": "RSS-Feed konnte nicht geladen oder verarbeitet werden. Bitte prüfen Sie die URL."
+  },
+  "btnUndo": {
+    "message": "Rückgängig"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Kauf mir einen Kaffee"
+  },
+  "discussionsTitle": {
+    "message": "Diskussionen"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Hintergrund nach Design trennen"
   }
 }

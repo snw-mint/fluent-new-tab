@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "День недели"
   },
+  "timeFormatLabel": {
+    "message": "Формат времени"
+  },
+  "timeFormat24": {
+    "message": "24 часа"
+  },
+  "timeFormat24Sec": {
+    "message": "24 часа с секундами"
+  },
+  "timeFormat12": {
+    "message": "12 часов"
+  },
+  "timeFormat12Sec": {
+    "message": "12 часов с секундами"
+  },
+  "timeFormatCustom": {
+    "message": "Пользовательский"
+  },
+  "customPatternLabel": {
+    "message": "Пользовательский шаблон"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Часовой пояс"
+  },
+  "timezonePlaceholder": {
+    "message": "Местное время ПК"
+  },
   "weekday_0": {
     "message": "Воскресенье"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Ожидается плохое качество воздуха (AQI: $VALUE$)."
+  },
   "searchTitle": {
     "message": "Поиск"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Помогите поддерживать проект в актуальном состоянии."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Документация"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Узнайте, как пользоваться Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Сетка заполнена"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Перетащите изображение или видео сюда или"
   },
+  "readRecommendations": {
+    "message": "Читать рекомендации"
+  },
   "searchEngineTip": {
     "message": "Здесь можно изменить поисковую систему"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Здесь можно сменить провайдера ИИ"
+  },
+  "feedTitle": {
+    "message": "Лента"
+  },
+  "feedModeMinimal": {
+    "message": "Минимальный"
+  },
+  "feedModeExpanded": {
+    "message": "Расширенный"
+  },
+  "feedModeHidden": {
+    "message": "Скрытый"
+  },
+  "feedRssTitle": {
+    "message": "Редактировать ленты"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL RSS или ATOM"
+  },
+  "feedAddField": {
+    "message": "Добавить поле"
+  },
+  "feedEmptyTitle": {
+    "message": "Нет доступных записей в ленте"
+  },
+  "feedEmptyDesc": {
+    "message": "Откройте Настройки > Лента > Редактировать RSS, чтобы настроить источники."
+  },
+  "feedAll": {
+    "message": "Все"
+  },
+  "feedErrorTitle": {
+    "message": "Ошибка ленты"
+  },
+  "feedErrorDesc": {
+    "message": "Не удалось загрузить или обработать RSS-ленту. Проверьте URL."
+  },
+  "btnUndo": {
+    "message": "Отменить"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Угостить кофе"
+  },
+  "discussionsTitle": {
+    "message": "Обсуждения"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Разные обои для тем"
   }
 }

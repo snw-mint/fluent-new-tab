@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "星期"
   },
+  "timeFormatLabel": {
+    "message": "時間格式"
+  },
+  "timeFormat24": {
+    "message": "24 小時制"
+  },
+  "timeFormat24Sec": {
+    "message": "24 小時制（含秒）"
+  },
+  "timeFormat12": {
+    "message": "12 小時制"
+  },
+  "timeFormat12Sec": {
+    "message": "12 小時制（含秒）"
+  },
+  "timeFormatCustom": {
+    "message": "自訂"
+  },
+  "customPatternLabel": {
+    "message": "自訂格式"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "時區"
+  },
+  "timezonePlaceholder": {
+    "message": "本機電腦時間"
+  },
   "weekday_0": {
     "message": "星期日"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "預計空氣品質不佳（AQI：$VALUE$）。"
+  },
   "searchTitle": {
     "message": "搜尋"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "請協助保持專案內容的更新。"
   },
+  "wizardFinalDocsTitle": {
+    "message": "說明文件"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "了解如何使用 Fluent New Tab。"
+  },
   "gridFullTitle": {
     "message": "網格已滿"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "將圖片或影片拖曳至此處，或"
   },
+  "readRecommendations": {
+    "message": "閱讀建議"
+  },
   "searchEngineTip": {
     "message": "您可以在這裡更改搜尋引擎"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "由此變更 AI 提供者"
+  },
+  "feedTitle": {
+    "message": "訂閱動態"
+  },
+  "feedModeMinimal": {
+    "message": "精簡"
+  },
+  "feedModeExpanded": {
+    "message": "展開"
+  },
+  "feedModeHidden": {
+    "message": "隱藏"
+  },
+  "feedRssTitle": {
+    "message": "編輯訂閱源"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS 或 ATOM 網址"
+  },
+  "feedAddField": {
+    "message": "新增欄位"
+  },
+  "feedEmptyTitle": {
+    "message": "目前沒有可用的訂閱項目"
+  },
+  "feedEmptyDesc": {
+    "message": "請開啟 設定 > 訂閱動態 > 編輯 RSS 來設定您的來源。"
+  },
+  "feedAll": {
+    "message": "全部"
+  },
+  "feedErrorTitle": {
+    "message": "訂閱源錯誤"
+  },
+  "feedErrorDesc": {
+    "message": "無法取得或解析 RSS 訂閱源。請檢查網址。"
+  },
+  "btnUndo": {
+    "message": "復原"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "請我喝杯咖啡"
+  },
+  "discussionsTitle": {
+    "message": "討論區"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "依佈景主題分開設定桌布"
   }
 }

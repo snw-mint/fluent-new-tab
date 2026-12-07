@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Dzień powszedni"
   },
+  "timeFormatLabel": {
+    "message": "Format czasu"
+  },
+  "timeFormat24": {
+    "message": "24 godziny"
+  },
+  "timeFormat24Sec": {
+    "message": "24 godziny z sekundami"
+  },
+  "timeFormat12": {
+    "message": "12 godzin"
+  },
+  "timeFormat12Sec": {
+    "message": "12 godzin z sekundami"
+  },
+  "timeFormatCustom": {
+    "message": "Niestandardowy"
+  },
+  "customPatternLabel": {
+    "message": "Niestandardowy wzór"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Strefa czasowa"
+  },
+  "timezonePlaceholder": {
+    "message": "Lokalny czas komputera"
+  },
   "weekday_0": {
     "message": "Niedziela"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Oczekiwana słaba jakość powietrza (AQI: $VALUE$)."
+  },
   "searchTitle": {
     "message": "Wyszukiwanie"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Pomóż nam dbać o aktualność projektu."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Dokumentacja"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Dowiedz się, jak korzystać z Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Siatka jest pełna"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Przeciągnij obraz lub wideo tutaj albo"
   },
+  "readRecommendations": {
+    "message": "Przeczytaj zalecenia"
+  },
   "searchEngineTip": {
     "message": "Tutaj możesz zmienić wyszukiwarkę"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Tutaj możesz zmienić dostawcę AI"
+  },
+  "feedTitle": {
+    "message": "Kanał"
+  },
+  "feedModeMinimal": {
+    "message": "Minimalny"
+  },
+  "feedModeExpanded": {
+    "message": "Rozszerzony"
+  },
+  "feedModeHidden": {
+    "message": "Ukryty"
+  },
+  "feedRssTitle": {
+    "message": "Edytuj kanały"
+  },
+  "feedRssUrlLabel": {
+    "message": "Adres URL RSS lub ATOM"
+  },
+  "feedAddField": {
+    "message": "Dodaj pole"
+  },
+  "feedEmptyTitle": {
+    "message": "Brak dostępnych elementów kanału"
+  },
+  "feedEmptyDesc": {
+    "message": "Otwórz Ustawienia > Kanał > Edytuj RSS, aby skonfigurować źródła."
+  },
+  "feedAll": {
+    "message": "Wszystkie"
+  },
+  "feedErrorTitle": {
+    "message": "Błąd kanału"
+  },
+  "feedErrorDesc": {
+    "message": "Nie udało się pobrać lub przetworzyć kanału RSS. Sprawdź adres URL."
+  },
+  "btnUndo": {
+    "message": "Cofnij"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Postaw mi kawę"
+  },
+  "discussionsTitle": {
+    "message": "Dyskusje"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Osobna tapeta dla motywu"
   }
 }

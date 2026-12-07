@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Ugedag"
   },
+  "timeFormatLabel": {
+    "message": "Tidsformat"
+  },
+  "timeFormat24": {
+    "message": "24 timer"
+  },
+  "timeFormat24Sec": {
+    "message": "24 timer med sekunder"
+  },
+  "timeFormat12": {
+    "message": "12 timer"
+  },
+  "timeFormat12Sec": {
+    "message": "12 timer med sekunder"
+  },
+  "timeFormatCustom": {
+    "message": "Brugerdefineret"
+  },
+  "customPatternLabel": {
+    "message": "Brugerdefineret mønster"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Tidszone"
+  },
+  "timezonePlaceholder": {
+    "message": "Lokal PC-tid"
+  },
   "weekday_0": {
     "message": "Søndag"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Dårlig luftkvalitet (AQI: $VALUE$) forventes."
+  },
   "searchTitle": {
     "message": "Søgning"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Hjælp med at holde projektet opdateret."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Dokumentation"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Lær hvordan du bruger Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Gitteret er fuldt"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Træk et billede eller en video herhen eller"
   },
+  "readRecommendations": {
+    "message": "Læs anbefalinger"
+  },
   "searchEngineTip": {
     "message": "Du kan ændre søgemaskinen her"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Du kan skifte AI-udbyder her"
+  },
+  "feedTitle": {
+    "message": "Feed"
+  },
+  "feedModeMinimal": {
+    "message": "Minimal"
+  },
+  "feedModeExpanded": {
+    "message": "Udvidet"
+  },
+  "feedModeHidden": {
+    "message": "Skjult"
+  },
+  "feedRssTitle": {
+    "message": "Rediger feeds"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS- eller ATOM-URL"
+  },
+  "feedAddField": {
+    "message": "Tilføj felt"
+  },
+  "feedEmptyTitle": {
+    "message": "Ingen feed-elementer tilgængelige"
+  },
+  "feedEmptyDesc": {
+    "message": "Åbn Indstillinger > Feed > Rediger RSS for at konfigurere dine kilder."
+  },
+  "feedAll": {
+    "message": "Alle"
+  },
+  "feedErrorTitle": {
+    "message": "Feed-fejl"
+  },
+  "feedErrorDesc": {
+    "message": "Kunne ikke hente eller fortolke RSS-feedet. Tjek venligst URL-adressen."
+  },
+  "btnUndo": {
+    "message": "Fortryd"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Køb mig en kaffe"
+  },
+  "discussionsTitle": {
+    "message": "Diskussioner"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Separat baggrund efter tema"
   }
 }

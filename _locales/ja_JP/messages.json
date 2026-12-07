@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "平日"
   },
+  "timeFormatLabel": {
+    "message": "時刻の形式"
+  },
+  "timeFormat24": {
+    "message": "24時間"
+  },
+  "timeFormat24Sec": {
+    "message": "24時間（秒あり）"
+  },
+  "timeFormat12": {
+    "message": "12時間"
+  },
+  "timeFormat12Sec": {
+    "message": "12時間（秒あり）"
+  },
+  "timeFormatCustom": {
+    "message": "カスタム"
+  },
+  "customPatternLabel": {
+    "message": "カスタムパターン"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "タイムゾーン"
+  },
+  "timezonePlaceholder": {
+    "message": "ローカルPC時刻"
+  },
   "weekday_0": {
     "message": "日曜日"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "大気質の悪化（AQI: $VALUE$）が予想されます。"
+  },
   "searchTitle": {
     "message": "検索"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "このプロジェクトの最新情報を維持するためにご協力ください。"
   },
+  "wizardFinalDocsTitle": {
+    "message": "ドキュメント"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Fluent New Tab の使い方を学ぶ。"
+  },
   "gridFullTitle": {
     "message": "グリッドがいっぱいです"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "画像または動画をここにドラッグするか、"
   },
+  "readRecommendations": {
+    "message": "推奨事項を読む"
+  },
   "searchEngineTip": {
     "message": "ここで検索エンジンを変更できます"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "ここからAIプロバイダーを変更できます"
+  },
+  "feedTitle": {
+    "message": "フィード"
+  },
+  "feedModeMinimal": {
+    "message": "最小"
+  },
+  "feedModeExpanded": {
+    "message": "展開"
+  },
+  "feedModeHidden": {
+    "message": "非表示"
+  },
+  "feedRssTitle": {
+    "message": "フィードを編集"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS または ATOM URL"
+  },
+  "feedAddField": {
+    "message": "フィールドを追加"
+  },
+  "feedEmptyTitle": {
+    "message": "利用可能なフィード項目がありません"
+  },
+  "feedEmptyDesc": {
+    "message": "設定 > フィード > RSSを編集 を開いてソースを設定してください。"
+  },
+  "feedAll": {
+    "message": "すべて"
+  },
+  "feedErrorTitle": {
+    "message": "フィードエラー"
+  },
+  "feedErrorDesc": {
+    "message": "RSSフィードの取得または解析に失敗しました。URLを確認してください。"
+  },
+  "btnUndo": {
+    "message": "元に戻す"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "コーヒーをおごる"
+  },
+  "discussionsTitle": {
+    "message": "ディスカッション"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "テーマ別に壁紙を分ける"
   }
 }

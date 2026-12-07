@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Viikonpäivä"
   },
+  "timeFormatLabel": {
+    "message": "Ajan muoto"
+  },
+  "timeFormat24": {
+    "message": "24 tuntia"
+  },
+  "timeFormat24Sec": {
+    "message": "24 tuntia sekunneilla"
+  },
+  "timeFormat12": {
+    "message": "12 tuntia"
+  },
+  "timeFormat12Sec": {
+    "message": "12 tuntia sekunneilla"
+  },
+  "timeFormatCustom": {
+    "message": "Mukautettu"
+  },
+  "customPatternLabel": {
+    "message": "Mukautettu malli"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Aikavyöhyke"
+  },
+  "timezonePlaceholder": {
+    "message": "Tietokoneen paikallinen aika"
+  },
   "weekday_0": {
     "message": "Sunnuntai"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Huonoa ilmanlaatua (AQI: $VALUE$) odotettavissa."
+  },
   "searchTitle": {
     "message": "Haku"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Auta pitämään projekti ajan tasalla."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Dokumentaatio"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Opi käyttämään Fluent New Tab -laajennusta."
+  },
   "gridFullTitle": {
     "message": "Ruudukko on täynnä"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Vedä kuva tai video tähän tai"
   },
+  "readRecommendations": {
+    "message": "Lue suositukset"
+  },
   "searchEngineTip": {
     "message": "Voit vaihtaa hakukonetta tästä"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Voit vaihtaa tekoälyntarjoajaa tästä"
+  },
+  "feedTitle": {
+    "message": "Syöte"
+  },
+  "feedModeMinimal": {
+    "message": "Minimaalinen"
+  },
+  "feedModeExpanded": {
+    "message": "Laajennettu"
+  },
+  "feedModeHidden": {
+    "message": "Piilotettu"
+  },
+  "feedRssTitle": {
+    "message": "Muokkaa syötteitä"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS- tai ATOM-osoite"
+  },
+  "feedAddField": {
+    "message": "Lisää kenttä"
+  },
+  "feedEmptyTitle": {
+    "message": "Ei syötekohteita saatavilla"
+  },
+  "feedEmptyDesc": {
+    "message": "Avaa Asetukset > Syöte > Muokkaa RSS määrittääksesi lähteet."
+  },
+  "feedAll": {
+    "message": "Kaikki"
+  },
+  "feedErrorTitle": {
+    "message": "Syötevirhe"
+  },
+  "feedErrorDesc": {
+    "message": "RSS-syötteen haku tai jäsennys epäonnistui. Tarkista osoite."
+  },
+  "btnUndo": {
+    "message": "Kumoa"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Tarjoa minulle kahvi"
+  },
+  "discussionsTitle": {
+    "message": "Keskustelut"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Erillinen taustakuva teeman mukaan"
   }
 }

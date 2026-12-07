@@ -816,5 +816,20 @@
   },
   "feedErrorDesc": {
     "message": "Failed to fetch or parse the RSS feed. Please check the URL."
+  },
+  "btnUndo": {
+    "message": "Undo"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Buy me a coffee"
+  },
+  "discussionsTitle": {
+    "message": "Discussions"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Separate wallpaper by theme"
   }
 }

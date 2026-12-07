@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Hétköznap"
   },
+  "timeFormatLabel": {
+    "message": "Időformátum"
+  },
+  "timeFormat24": {
+    "message": "24 órás"
+  },
+  "timeFormat24Sec": {
+    "message": "24 órás másodpercekkel"
+  },
+  "timeFormat12": {
+    "message": "12 órás"
+  },
+  "timeFormat12Sec": {
+    "message": "12 órás másodpercekkel"
+  },
+  "timeFormatCustom": {
+    "message": "Egyéni"
+  },
+  "customPatternLabel": {
+    "message": "Egyéni minta"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Időzóna"
+  },
+  "timezonePlaceholder": {
+    "message": "Helyi számítógép ideje"
+  },
   "weekday_0": {
     "message": "Vasárnap"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Rossz levegőminőség (AQI: $VALUE$) várható."
+  },
   "searchTitle": {
     "message": "Keresés"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Segíts a projekt frissítésében!"
   },
+  "wizardFinalDocsTitle": {
+    "message": "Dokumentáció"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Tanuld meg a Fluent New Tab használatát."
+  },
   "gridFullTitle": {
     "message": "A rács megtelt"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Húzz ide egy képet vagy videót, vagy"
   },
+  "readRecommendations": {
+    "message": "Ajánlások elolvasása"
+  },
   "searchEngineTip": {
     "message": "Itt tudod megváltoztatni a keresőt"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Itt módosíthatja az AI-szolgáltatót"
+  },
+  "feedTitle": {
+    "message": "Hírfolyam"
+  },
+  "feedModeMinimal": {
+    "message": "Minimális"
+  },
+  "feedModeExpanded": {
+    "message": "Kibontott"
+  },
+  "feedModeHidden": {
+    "message": "Rejtett"
+  },
+  "feedRssTitle": {
+    "message": "Hírfolyamok szerkesztése"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS vagy ATOM URL"
+  },
+  "feedAddField": {
+    "message": "Mező hozzáadása"
+  },
+  "feedEmptyTitle": {
+    "message": "Nincsenek elérhető hírfolyam-elemek"
+  },
+  "feedEmptyDesc": {
+    "message": "Nyisd meg a Beállítások > Hírfolyam > RSS szerkesztése menüt a források megadásához."
+  },
+  "feedAll": {
+    "message": "Összes"
+  },
+  "feedErrorTitle": {
+    "message": "Hírfolyam hiba"
+  },
+  "feedErrorDesc": {
+    "message": "Nem sikerült lekérni vagy feldolgozni az RSS-hírfolyamot. Ellenőrizd az URL-t."
+  },
+  "btnUndo": {
+    "message": "Visszavonás"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Hívj meg egy kávéra"
+  },
+  "discussionsTitle": {
+    "message": "Beszélgetések"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Külön háttérkép témánként"
   }
 }

@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Будні"
   },
+  "timeFormatLabel": {
+    "message": "Формат часу"
+  },
+  "timeFormat24": {
+    "message": "24 години"
+  },
+  "timeFormat24Sec": {
+    "message": "24 години із секундами"
+  },
+  "timeFormat12": {
+    "message": "12 годин"
+  },
+  "timeFormat12Sec": {
+    "message": "12 годин із секундами"
+  },
+  "timeFormatCustom": {
+    "message": "Власний"
+  },
+  "customPatternLabel": {
+    "message": "Власний шаблон"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Часовий пояс"
+  },
+  "timezonePlaceholder": {
+    "message": "Місцевий час ПК"
+  },
   "weekday_0": {
     "message": "Неділя"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Очікується погана якість повітря (AQI: $VALUE$)."
+  },
   "searchTitle": {
     "message": "Пошук"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Допоможіть підтримувати проект в актуальному стані."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Документація"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Дізнайтеся, як користуватися Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Сітка заповнена"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Перетягніть зображення або відео сюди або"
   },
+  "readRecommendations": {
+    "message": "Читати рекомендації"
+  },
   "searchEngineTip": {
     "message": "Ви можете змінити пошукову систему тут"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Тут можна змінити провайдера ШІ"
+  },
+  "feedTitle": {
+    "message": "Стрічка"
+  },
+  "feedModeMinimal": {
+    "message": "Мінімальний"
+  },
+  "feedModeExpanded": {
+    "message": "Розширений"
+  },
+  "feedModeHidden": {
+    "message": "Прихований"
+  },
+  "feedRssTitle": {
+    "message": "Редагувати стрічки"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL RSS або ATOM"
+  },
+  "feedAddField": {
+    "message": "Додати поле"
+  },
+  "feedEmptyTitle": {
+    "message": "Немає доступних елементів стрічки"
+  },
+  "feedEmptyDesc": {
+    "message": "Відкрийте Налаштування > Стрічка > Редагувати RSS, щоб налаштувати джерела."
+  },
+  "feedAll": {
+    "message": "Усі"
+  },
+  "feedErrorTitle": {
+    "message": "Помилка стрічки"
+  },
+  "feedErrorDesc": {
+    "message": "Не вдалося завантажити або обробити RSS-стрічку. Перевірте URL."
+  },
+  "btnUndo": {
+    "message": "Скасувати"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Пригостити кавою"
+  },
+  "discussionsTitle": {
+    "message": "Обговорення"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Окремі шпалери для тем"
   }
 }

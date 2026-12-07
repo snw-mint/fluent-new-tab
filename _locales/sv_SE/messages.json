@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Vardag"
   },
+  "timeFormatLabel": {
+    "message": "Tidsformat"
+  },
+  "timeFormat24": {
+    "message": "24 timmar"
+  },
+  "timeFormat24Sec": {
+    "message": "24 timmar med sekunder"
+  },
+  "timeFormat12": {
+    "message": "12 timmar"
+  },
+  "timeFormat12Sec": {
+    "message": "12 timmar med sekunder"
+  },
+  "timeFormatCustom": {
+    "message": "Anpassat"
+  },
+  "customPatternLabel": {
+    "message": "Anpassat mönster"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Tidszon"
+  },
+  "timezonePlaceholder": {
+    "message": "Lokal datortid"
+  },
   "weekday_0": {
     "message": "Söndag"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Dålig luftkvalitet (AQI: $VALUE$) förväntas."
+  },
   "searchTitle": {
     "message": "Sök"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Hjälp till att hålla projektet uppdaterat."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Dokumentation"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Lär dig hur du använder Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Rutnätet är fullt"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Dra en bild eller video hit eller"
   },
+  "readRecommendations": {
+    "message": "Läs rekommendationer"
+  },
   "searchEngineTip": {
     "message": "Du kan ändra sökmotor här"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Du kan ändra AI-leverantör här"
+  },
+  "feedTitle": {
+    "message": "Flöde"
+  },
+  "feedModeMinimal": {
+    "message": "Minimal"
+  },
+  "feedModeExpanded": {
+    "message": "Utökad"
+  },
+  "feedModeHidden": {
+    "message": "Dold"
+  },
+  "feedRssTitle": {
+    "message": "Redigera flöden"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS- eller ATOM-URL"
+  },
+  "feedAddField": {
+    "message": "Lägg till fält"
+  },
+  "feedEmptyTitle": {
+    "message": "Inga flödesobjekt tillgängliga"
+  },
+  "feedEmptyDesc": {
+    "message": "Öppna Inställningar > Flöde > Redigera RSS för att konfigurera dina källor."
+  },
+  "feedAll": {
+    "message": "Alla"
+  },
+  "feedErrorTitle": {
+    "message": "Flödesfel"
+  },
+  "feedErrorDesc": {
+    "message": "Kunde inte hämta eller tolka RSS-flödet. Kontrollera URL:en."
+  },
+  "btnUndo": {
+    "message": "Ångra"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Bjud mig på en kaffe"
+  },
+  "discussionsTitle": {
+    "message": "Diskussioner"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Separat bakgrundsbild per tema"
   }
 }

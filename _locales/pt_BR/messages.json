@@ -439,21 +439,21 @@
       }
     }
   },
-  "alertAirQualityBad": {
-    "message": "Qualidade do ar ruim (AQI: $VALUE$) esperada.",
-    "placeholders": {
-      "value": {
-        "content": "$1",
-        "example": "165"
-      }
-    }
-  },
   "alertPollenHigh": {
     "message": "Esperados altos níveis de pólen ($POLLEN$)",
     "placeholders": {
       "pollen": {
         "content": "$1",
         "example": "grass"
+      }
+    }
+  },
+  "alertAirQualityBad": {
+    "message": "Qualidade do ar ruim (AQI: $VALUE$) esperada.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
       }
     }
   },
@@ -816,5 +816,20 @@
   },
   "feedErrorDesc": {
     "message": "Falha ao buscar ou processar o feed RSS. Verifique a URL."
+  },
+  "btnUndo": {
+    "message": "Desfazer"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Apoie com um café"
+  },
+  "discussionsTitle": {
+    "message": "Discussões"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Separar papel de parede por tema"
   }
 }

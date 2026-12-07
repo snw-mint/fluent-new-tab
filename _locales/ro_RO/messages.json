@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Zi lucrătoare"
   },
+  "timeFormatLabel": {
+    "message": "Format oră"
+  },
+  "timeFormat24": {
+    "message": "24 ore"
+  },
+  "timeFormat24Sec": {
+    "message": "24 ore cu secunde"
+  },
+  "timeFormat12": {
+    "message": "12 ore"
+  },
+  "timeFormat12Sec": {
+    "message": "12 ore cu secunde"
+  },
+  "timeFormatCustom": {
+    "message": "Personalizat"
+  },
+  "customPatternLabel": {
+    "message": "Model personalizat"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Fus orar"
+  },
+  "timezonePlaceholder": {
+    "message": "Ora locală a PC-ului"
+  },
   "weekday_0": {
     "message": "Duminică"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Se așteaptă o calitate slabă a aerului (AQI: $VALUE$)."
+  },
   "searchTitle": {
     "message": "Căutare"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Ajută-ne să menținem proiectul la zi."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Documentație"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Află cum să folosești Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Grila este plină"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Trage o imagine sau un videoclip aici sau"
   },
+  "readRecommendations": {
+    "message": "Citește recomandările"
+  },
   "searchEngineTip": {
     "message": "Puteți schimba motorul de căutare aici"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Puteți schimba furnizorul de IA aici"
+  },
+  "feedTitle": {
+    "message": "Flux"
+  },
+  "feedModeMinimal": {
+    "message": "Minimal"
+  },
+  "feedModeExpanded": {
+    "message": "Extins"
+  },
+  "feedModeHidden": {
+    "message": "Ascuns"
+  },
+  "feedRssTitle": {
+    "message": "Editează fluxurile"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL RSS sau ATOM"
+  },
+  "feedAddField": {
+    "message": "Adaugă câmp"
+  },
+  "feedEmptyTitle": {
+    "message": "Nu există articole disponibile în flux"
+  },
+  "feedEmptyDesc": {
+    "message": "Deschide Setări > Flux > Editează RSS pentru a configura sursele."
+  },
+  "feedAll": {
+    "message": "Toate"
+  },
+  "feedErrorTitle": {
+    "message": "Eroare flux"
+  },
+  "feedErrorDesc": {
+    "message": "Nu s-a putut prelua sau analiza fluxul RSS. Verifică URL-ul."
+  },
+  "btnUndo": {
+    "message": "Anulează"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Cumpără-mi o cafea"
+  },
+  "discussionsTitle": {
+    "message": "Discuții"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Fundal separat după temă"
   }
 }

@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "요일"
   },
+  "timeFormatLabel": {
+    "message": "시간 형식"
+  },
+  "timeFormat24": {
+    "message": "24시간"
+  },
+  "timeFormat24Sec": {
+    "message": "24시간(초 포함)"
+  },
+  "timeFormat12": {
+    "message": "12시간"
+  },
+  "timeFormat12Sec": {
+    "message": "12시간(초 포함)"
+  },
+  "timeFormatCustom": {
+    "message": "사용자 지정"
+  },
+  "customPatternLabel": {
+    "message": "사용자 지정 패턴"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "시간대"
+  },
+  "timezonePlaceholder": {
+    "message": "로컬 PC 시간"
+  },
   "weekday_0": {
     "message": "일요일"
   },
@@ -417,6 +447,9 @@
         "example": "grass"
       }
     }
+  },
+  "alertAirQualityBad": {
+    "message": "대기질 나쁨(AQI: $VALUE$)이 예상됩니다."
   },
   "searchTitle": {
     "message": "검색"
@@ -730,6 +763,9 @@
   "wallpaperDragText": {
     "message": "이미지 또는 동영상을 여기로 드래그하거나"
   },
+  "readRecommendations": {
+    "message": "권장 사항 읽기"
+  },
   "searchEngineTip": {
     "message": "여기에서 검색 엔진을 변경할 수 있습니다."
   },
@@ -747,6 +783,9 @@
   },
   "feedModeExpanded": {
     "message": "자세하게"
+  },
+  "feedModeHidden": {
+    "message": "숨김"
   },
   "feedRssTitle": {
     "message": "피드 수정하기"
@@ -771,5 +810,20 @@
   },
   "feedErrorDesc": {
     "message": "RSS 피드를 가져오거나 추출하는데 실패 하였습니다. 피드 링크가 정확한지 확인 해주세요."
+  },
+  "btnUndo": {
+    "message": "실행 취소"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "커피 한 잔 후원하기"
+  },
+  "discussionsTitle": {
+    "message": "토론"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "테마별 배경화면 분리"
   }
 }

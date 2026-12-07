@@ -1,6 +1,6 @@
 {
   "name": "fluent-new-tab",
-  "version": "4.13",
+  "version": "4.14",
   "private": true,
   "description": "Build tooling for Fluent New Tab (browser extension)",
   "scripts": {

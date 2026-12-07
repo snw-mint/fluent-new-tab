@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Weekdag"
   },
+  "timeFormatLabel": {
+    "message": "Tijdnotatie"
+  },
+  "timeFormat24": {
+    "message": "24 uur"
+  },
+  "timeFormat24Sec": {
+    "message": "24 uur met seconden"
+  },
+  "timeFormat12": {
+    "message": "12 uur"
+  },
+  "timeFormat12Sec": {
+    "message": "12 uur met seconden"
+  },
+  "timeFormatCustom": {
+    "message": "Aangepast"
+  },
+  "customPatternLabel": {
+    "message": "Aangepast patroon"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Tijdzone"
+  },
+  "timezonePlaceholder": {
+    "message": "Lokale pc-tijd"
+  },
   "weekday_0": {
     "message": "Zondag"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Slechte luchtkwaliteit (AQI: $VALUE$) verwacht."
+  },
   "searchTitle": {
     "message": "Zoeken"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Help mee om het project up-to-date te houden."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Documentatie"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Leer hoe je Fluent New Tab gebruikt."
+  },
   "gridFullTitle": {
     "message": "Raster is vol"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Sleep een afbeelding of video hierheen of"
   },
+  "readRecommendations": {
+    "message": "Aanbevelingen lezen"
+  },
   "searchEngineTip": {
     "message": "Hier kunt u de zoekmachine wijzigen"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Je kunt de AI-provider hier wijzigen"
+  },
+  "feedTitle": {
+    "message": "Feed"
+  },
+  "feedModeMinimal": {
+    "message": "Minimaal"
+  },
+  "feedModeExpanded": {
+    "message": "Uitgebreid"
+  },
+  "feedModeHidden": {
+    "message": "Verborgen"
+  },
+  "feedRssTitle": {
+    "message": "Feeds bewerken"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS- of ATOM-URL"
+  },
+  "feedAddField": {
+    "message": "Veld toevoegen"
+  },
+  "feedEmptyTitle": {
+    "message": "Geen feed-items beschikbaar"
+  },
+  "feedEmptyDesc": {
+    "message": "Open Instellingen > Feed > RSS bewerken om je bronnen in te stellen."
+  },
+  "feedAll": {
+    "message": "Alles"
+  },
+  "feedErrorTitle": {
+    "message": "Feed-fout"
+  },
+  "feedErrorDesc": {
+    "message": "Kan de RSS-feed niet ophalen of verwerken. Controleer de URL."
+  },
+  "btnUndo": {
+    "message": "Ongedaan maken"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Koop een koffie voor mij"
+  },
+  "discussionsTitle": {
+    "message": "Discussies"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Aparte achtergrond per thema"
   }
 }

@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Nama Hari"
   },
+  "timeFormatLabel": {
+    "message": "Format waktu"
+  },
+  "timeFormat24": {
+    "message": "24 jam"
+  },
+  "timeFormat24Sec": {
+    "message": "24 jam dengan detik"
+  },
+  "timeFormat12": {
+    "message": "12 jam"
+  },
+  "timeFormat12Sec": {
+    "message": "12 jam dengan detik"
+  },
+  "timeFormatCustom": {
+    "message": "Kustom"
+  },
+  "customPatternLabel": {
+    "message": "Pola kustom"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Zona waktu"
+  },
+  "timezonePlaceholder": {
+    "message": "Waktu lokal PC"
+  },
   "weekday_0": {
     "message": "Minggu"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Kualitas udara buruk (AQI: $VALUE$) diperkirakan terjadi."
+  },
   "searchTitle": {
     "message": "Pencarian"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Bantu menjaga proyek ini tetap berkembang."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Dokumentasi"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Pelajari cara menggunakan Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Kisi Sudah Penuh"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Seret gambar atau video ke sini atau"
   },
+  "readRecommendations": {
+    "message": "Baca rekomendasi"
+  },
   "searchEngineTip": {
     "message": "Anda dapat mengubah mesin pencari di sini"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Ubah penyedia AI di sini"
+  },
+  "feedTitle": {
+    "message": "Feed"
+  },
+  "feedModeMinimal": {
+    "message": "Minimal"
+  },
+  "feedModeExpanded": {
+    "message": "Diperluas"
+  },
+  "feedModeHidden": {
+    "message": "Tersembunyi"
+  },
+  "feedRssTitle": {
+    "message": "Edit Feed"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL RSS atau ATOM"
+  },
+  "feedAddField": {
+    "message": "Tambah kolom"
+  },
+  "feedEmptyTitle": {
+    "message": "Tidak ada item feed tersedia"
+  },
+  "feedEmptyDesc": {
+    "message": "Buka Pengaturan > Feed > Edit RSS untuk mengatur sumber Anda."
+  },
+  "feedAll": {
+    "message": "Semua"
+  },
+  "feedErrorTitle": {
+    "message": "Kesalahan Feed"
+  },
+  "feedErrorDesc": {
+    "message": "Gagal mengambil atau memproses feed RSS. Silakan periksa URL."
+  },
+  "btnUndo": {
+    "message": "Urungkan"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Traktir saya kopi"
+  },
+  "discussionsTitle": {
+    "message": "Diskusi"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Pisahkan wallpaper berdasarkan tema"
   }
 }

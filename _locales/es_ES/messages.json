@@ -23,6 +23,9 @@
   "appearanceTitle": {
     "message": "Apariencia"
   },
+  "mainUiScaleLabel": {
+    "message": "Escala de interfaz de usuario principal"
+  },
   "displayTitle": {
     "message": "Pantalla"
   },
@@ -73,8 +76,20 @@
       }
     }
   },
+  "customColorTitle": {
+    "message": "Color personalizado"
+  },
+  "wizardAccentLabel": {
+    "message": "Color de acento"
+  },
   "displayGreeting": {
     "message": "Saludo"
+  },
+  "greetingNameLabel": {
+    "message": "Su nombre"
+  },
+  "highlightNameLabel": {
+    "message": "Resaltar nombre"
   },
   "displayTime": {
     "message": "Hora"
@@ -103,6 +118,36 @@
   "dateWeekday": {
     "message": "Día laborable"
   },
+  "timeFormatLabel": {
+    "message": "Formato de hora"
+  },
+  "timeFormat24": {
+    "message": "24 horas"
+  },
+  "timeFormat24Sec": {
+    "message": "24 horas con segundos"
+  },
+  "timeFormat12": {
+    "message": "12 horas"
+  },
+  "timeFormat12Sec": {
+    "message": "12 horas con segundos"
+  },
+  "timeFormatCustom": {
+    "message": "Personalizado"
+  },
+  "customPatternLabel": {
+    "message": "Patrón personalizado"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Zona horaria"
+  },
+  "timezonePlaceholder": {
+    "message": "Hora local del PC"
+  },
   "weekday_0": {
     "message": "Domingo"
   },
@@ -123,372 +168,6 @@
   },
   "weekday_6": {
     "message": "Sábado"
-  },
-  "weatherTitle": {
-    "message": "Clima"
-  },
-  "useFahrenheitLabel": {
-    "message": "Utiliza grados Fahrenheit"
-  },
-  "searchTitle": {
-    "message": "Buscar"
-  },
-  "searchStyleFull": {
-    "message": "A todo lo ancho"
-  },
-  "searchStyleCompact": {
-    "message": "Compacto"
-  },
-  "suggestionsOption": {
-    "message": "Sugerencias"
-  },
-  "clearSearchOption": {
-    "message": "Búsqueda simple (Google)"
-  },
-  "voiceSearchOption": {
-    "message": "Búsqueda por voz"
-  },
-  "visualSearchOption": {
-    "message": "Búsqueda visual"
-  },
-  "askAiOption": {
-    "message": "Pregúntale a la IA"
-  },
-  "searchPlaceholder": {
-    "message": "Buscar en la web"
-  },
-  "shortcutsTitle": {
-    "message": "Atajos"
-  },
-  "hideShortcutNamesLabel": {
-    "message": "Ocultar nombres"
-  },
-  "folderIconHelp": {
-    "message": "Encuentra iconos personalizados para carpetas en"
-  },
-  "shortcutRadiusLabel": {
-    "message": "Radio de la curva"
-  },
-  "rows1": {
-    "message": "1 fila"
-  },
-  "rows2": {
-    "message": "2 filas"
-  },
-  "rows3": {
-    "message": "3 filas"
-  },
-  "rows4": {
-    "message": "4 filas"
-  },
-  "addFolderTitle": {
-    "message": "Añadir carpeta"
-  },
-  "folderNameLabel": {
-    "message": "Nombre"
-  },
-  "editFolderTitle": {
-    "message": "Editar carpeta"
-  },
-  "chooseTypeTitle": {
-    "message": "Crear nuevo"
-  },
-  "backLabel": {
-    "message": "Atrás"
-  },
-  "addShortcutTitle": {
-    "message": "Añadir acceso directo"
-  },
-  "editShortcutTitle": {
-    "message": "Editar acceso directo"
-  },
-  "shortcutNameLabel": {
-    "message": "Nombre"
-  },
-  "shortcutUrlLabel": {
-    "message": "URL"
-  },
-  "addFaviconLabel": {
-    "message": "Icono personalizado"
-  },
-  "faviconUrlLabel": {
-    "message": "URL del icono"
-  },
-  "btnCancel": {
-    "message": "Cancelar"
-  },
-  "btnSave": {
-    "message": "Guardar"
-  },
-  "namePlaceholder": {
-    "message": "Tu nombre (opcional)"
-  },
-  "cityPlaceholder": {
-    "message": "ej., Los Ángeles, California"
-  },
-  "addShortcutLabel": {
-    "message": "Añadir"
-  },
-  "editLabel": {
-    "message": "Editar"
-  },
-  "removeLabel": {
-    "message": "Eliminar"
-  },
-  "moreOptionsLabel": {
-    "message": "Más opciones"
-  },
-  "styleNone": {
-    "message": "Ninguno"
-  },
-  "learnMoreLabel": {
-    "message": "Más información"
-  },
-  "warningUnderstood": {
-    "message": "Entendido"
-  },
-  "permissionRequiredTitle": {
-    "message": "Se requiere permiso"
-  },
-  "grantPermissionLabel": {
-    "message": "Conceder permiso"
-  },
-  "permissionRequiredMessage": {
-    "reauthNoticeTitle": {
-      "message": "Permission Required"
-    },
-    "message": "Para utilizar esta función, Fluent New Tab necesita permiso para acceder a «$API_NAME$». Esto garantiza tu privacidad y seguridad.",
-    "placeholders": {
-      "api_name": {
-        "content": "$1",
-        "example": "Open-Meteo API"
-      }
-    }
-  },
-  "updateNoticePrefix": {
-    "message": "Fluent New Tab se ha actualizado a la versión $VERSION$. ",
-    "placeholders": {
-      "version": {
-        "content": "$1",
-        "example": "v3.1"
-      }
-    }
-  },
-  "updateNoticeChangelog": {
-    "message": "Ver registro de cambios"
-  },
-  "wallpaperSourceLabel": {
-    "message": "Fuente de la imagen"
-  },
-  "nosourceOption": {
-    "message": "Sin fuente"
-  },
-  "accentWallpaperOption": {
-    "message": "Extraer del fondo de pantalla"
-  },
-  "iconsStyleLabel": {
-    "message": "Estilo de icono"
-  },
-  "rowsLabel": {
-    "message": "Filas"
-  },
-  "ecosystemLabel": {
-    "message": "Ecosistema"
-  },
-  "searchBarStyleLabe": {
-    "message": "Estilo de la barra de búsqueda"
-  },
-  "reduceBlurOption": {
-    "message": "Reducir el desenfoque"
-  },
-  "interfaceLanguageLabel": {
-    "message": "Idioma de la interfaz"
-  },
-  "warningDeleteFolderTitle": {
-    "message": "Eliminar carpeta"
-  },
-  "warningDeleteFolderMessage": {
-    "message": "¿Está seguro de que desea eliminar la carpeta «$FOLDER$»? Se eliminarán todos los accesos directos que contiene.",
-    "placeholders": {
-      "folder": {
-        "content": "$1",
-        "example": "Work"
-      }
-    }
-  },
-  "warningDeleteFoldersTitle": {
-    "message": "¿Desactivar carpetas?"
-  },
-  "warningDeleteFoldersMessage": {
-    "message": "Se eliminarán todas las carpetas y sus accesos directos. Esto no se puede deshacer a menos que tengas una copia de seguridad."
-  },
-  "warningDeleteFoldersConfirm": {
-    "message": "Eliminar carpetas"
-  },
-  "warningKeepEnabled": {
-    "message": "Mantener habilitado"
-  },
-  "warningAddEcosystemAppsTitle": {
-    "message": "¿Añadir apps de $ECOSYSTEM$?",
-    "placeholders": {
-      "ecosystem": {
-        "content": "$1",
-        "example": "Google Workspace"
-      }
-    }
-  },
-  "warningAddEcosystemAppsMessage": {
-    "message": "Esto creará una carpeta con 9 apps de $ECOSYSTEM$ en tus accesos directos. ¿Continuar?",
-    "placeholders": {
-      "ecosystem": {
-        "content": "$1",
-        "example": "Google Workspace"
-      }
-    }
-  },
-  "warningAddFolderConfirm": {
-    "message": "Añadir carpeta"
-  },
-  "launcherNoAppsTitle": {
-    "message": "No hay aplicaciones disponibles"
-  },
-  "launcherNoAppsAvailable": {
-    "message": "No hay aplicaciones disponibles para este ecosistema."
-  },
-  "shortcutsLimitReached": {
-    "message": "¡Se ha alcanzado el límite de accesos directos!"
-  },
-  "warningGridFullTitle": {
-    "message": "La red está llena"
-  },
-  "warningGridFullMessage": {
-    "message": "Has alcanzado el límite máximo de accesos directos de $LIMIT$ en la pantalla principal. Elimina algunos elementos o agrúpalos en una carpeta para liberar espacio.",
-    "placeholders": {
-      "limit": {
-        "content": "$1",
-        "example": "40"
-      }
-    }
-  },
-  "warningFolderFullTitle": {
-    "message": "La carpeta está llena"
-  },
-  "warningFolderFullMessage": {
-    "message": "Esta carpeta ha alcanzado el límite absoluto de $LIMIT$ elementos. Elimine algunos accesos directos antes de añadir otros nuevos.",
-    "placeholders": {
-      "limit": {
-        "content": "$1",
-        "example": "39"
-      }
-    }
-  },
-  "warningRestoreBackupTitle": {
-    "message": "¿Restaurar copia de seguridad?"
-  },
-  "warningRestoreBackupMessage": {
-    "message": "Esto sustituirá su configuración actual y sus accesos directos por los datos del archivo de copia de seguridad."
-  },
-  "warningRestoreBackupConfirm": {
-    "message": "Restaurar"
-  },
-  "backupExportSuccess": {
-    "message": "Configuración guardada en el archivo"
-  },
-  "warningInvalidBackupMessage": {
-    "message": "El archivo seleccionado no es una copia de seguridad válida."
-  },
-  "warningClose": {
-    "message": "Cerrar"
-  },
-  "gridFullTitle": {
-    "message": "La red está llena"
-  },
-  "gridFullMessage": {
-    "message": "Has alcanzado el límite máximo de accesos directos de $LIMIT$ en la pantalla principal. Elimina algunos elementos o agrúpalos en una carpeta para liberar espacio.",
-    "placeholders": {
-      "limit": {
-        "content": "$1",
-        "example": "40"
-      }
-    }
-  },
-  "folderFullTitle": {
-    "message": "La carpeta está llena"
-  },
-  "folderFullMessage": {
-    "message": "Esta carpeta ha alcanzado el límite absoluto de $LIMIT$ elementos. Elimine algunos accesos directos antes de añadir otros nuevos.",
-    "placeholders": {
-      "limit": {
-        "content": "$1",
-        "example": "39"
-      }
-    }
-  },
-  "searchingCity": {
-    "message": "Buscando..."
-  },
-  "noResultsFound": {
-    "message": "No se encontraron resultados"
-  },
-  "privacyPolicyLabel": {
-    "message": "Leer política de privacidad"
-  },
-  "highlightNameLabel": {
-    "message": "Resaltar nombre"
-  },
-  "bookmarksLabel": {
-    "message": "Marcadores"
-  },
-  "importBookmarksBtnText": {
-    "message": "Importar marcadores"
-  },
-  "importBookmarksWarningTitle": {
-    "message": "¿Importar marcadores?"
-  },
-  "importBookmarksWarningDesc": {
-    "message": "La importación de marcadores borrará sus atajos actuales. ¿Desea continuar?"
-  },
-  "editWallpaperLabel": {
-    "message": "Editar fondo de pantalla"
-  },
-  "uploadWallpaperBtnText": {
-    "message": "Subir"
-  },
-  "wallpaperUploadWarningTitle": {
-    "message": "Nota"
-  },
-  "wallpaperUploadWarningDesc": {
-    "message": "Dependiendo del dispositivo, los fondos de pantalla con relaciones de aspecto excepcionalmente altas o tamaños de archivo muy grandes pueden provocar tiempos de carga de extensiones más lentos."
-  },
-  "wallpaperDbErrorTitle": {
-    "message": "Error de almacenamiento"
-  },
-  "wallpaperDbErrorDesc": {
-    "message": "No se pudo guardar el fondo de pantalla en IndexedDB. El almacenamiento de tu navegador podría estar lleno o restringido."
-  },
-  "pauseLiveWallpaperLabel": {
-    "message": "Pausar fondo de pantalla"
-  },
-  "playLiveWallpaperLabel": {
-    "message": "Reproducir fondo de pantalla"
-  },
-  "pauseOnLowBatteryLabel": {
-    "message": "Pausar con batería baja (30%)"
-  },
-  "wallpaperDragText": {
-    "message": "Arrastra una imagen o video aquí o"
-  },
-  "mainUiScaleLabel": {
-    "message": "Escala de interfaz de usuario principal"
-  },
-  "customColorTitle": {
-    "message": "Color personalizado"
-  },
-  "wizardAccentLabel": {
-    "message": "Color de acento"
-  },
-  "greetingNameLabel": {
-    "message": "Su nombre"
   },
   "greetWeekMorning": {
     "message": "¡Que tengas una excelente $WEEK$, $NAME$!",
@@ -709,8 +388,14 @@
       }
     }
   },
+  "weatherTitle": {
+    "message": "Clima"
+  },
   "locationLabel": {
     "message": "Ubicación"
+  },
+  "useFahrenheitLabel": {
+    "message": "Utiliza grados Fahrenheit"
   },
   "weatherAlertsLabel": {
     "message": "Alertas meteorológicas"
@@ -763,6 +448,36 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Se espera mala calidad del aire (ICA: $VALUE$)."
+  },
+  "searchTitle": {
+    "message": "Buscar"
+  },
+  "searchStyleFull": {
+    "message": "A todo lo ancho"
+  },
+  "searchStyleCompact": {
+    "message": "Compacto"
+  },
+  "suggestionsOption": {
+    "message": "Sugerencias"
+  },
+  "clearSearchOption": {
+    "message": "Búsqueda simple (Google)"
+  },
+  "voiceSearchOption": {
+    "message": "Búsqueda por voz"
+  },
+  "visualSearchOption": {
+    "message": "Búsqueda visual"
+  },
+  "askAiOption": {
+    "message": "Pregúntale a la IA"
+  },
+  "searchPlaceholder": {
+    "message": "Buscar en la web"
+  },
   "visualSearchTitle": {
     "message": "Búsqueda Visual"
   },
@@ -780,6 +495,126 @@
   },
   "visualSearchSearchBtn": {
     "message": "Buscar"
+  },
+  "shortcutsTitle": {
+    "message": "Atajos"
+  },
+  "hideShortcutNamesLabel": {
+    "message": "Ocultar nombres"
+  },
+  "folderIconHelp": {
+    "message": "Encuentra iconos personalizados para carpetas en"
+  },
+  "shortcutRadiusLabel": {
+    "message": "Radio de la curva"
+  },
+  "rows1": {
+    "message": "1 fila"
+  },
+  "rows2": {
+    "message": "2 filas"
+  },
+  "rows3": {
+    "message": "3 filas"
+  },
+  "rows4": {
+    "message": "4 filas"
+  },
+  "addFolderTitle": {
+    "message": "Añadir carpeta"
+  },
+  "folderNameLabel": {
+    "message": "Nombre"
+  },
+  "editFolderTitle": {
+    "message": "Editar carpeta"
+  },
+  "chooseTypeTitle": {
+    "message": "Crear nuevo"
+  },
+  "backLabel": {
+    "message": "Atrás"
+  },
+  "addShortcutTitle": {
+    "message": "Añadir acceso directo"
+  },
+  "editShortcutTitle": {
+    "message": "Editar acceso directo"
+  },
+  "shortcutNameLabel": {
+    "message": "Nombre"
+  },
+  "shortcutUrlLabel": {
+    "message": "URL"
+  },
+  "addFaviconLabel": {
+    "message": "Icono personalizado"
+  },
+  "faviconUrlLabel": {
+    "message": "URL del icono"
+  },
+  "btnCancel": {
+    "message": "Cancelar"
+  },
+  "btnSave": {
+    "message": "Guardar"
+  },
+  "namePlaceholder": {
+    "message": "Tu nombre (opcional)"
+  },
+  "cityPlaceholder": {
+    "message": "ej., Los Ángeles, California"
+  },
+  "addShortcutLabel": {
+    "message": "Añadir"
+  },
+  "editLabel": {
+    "message": "Editar"
+  },
+  "removeLabel": {
+    "message": "Eliminar"
+  },
+  "moreOptionsLabel": {
+    "message": "Más opciones"
+  },
+  "styleNone": {
+    "message": "Ninguno"
+  },
+  "learnMoreLabel": {
+    "message": "Más información"
+  },
+  "warningUnderstood": {
+    "message": "Entendido"
+  },
+  "permissionRequiredTitle": {
+    "message": "Se requiere permiso"
+  },
+  "grantPermissionLabel": {
+    "message": "Conceder permiso"
+  },
+  "permissionRequiredMessage": {
+    "reauthNoticeTitle": {
+      "message": "Permission Required"
+    },
+    "message": "Para utilizar esta función, Fluent New Tab necesita permiso para acceder a «$API_NAME$». Esto garantiza tu privacidad y seguridad.",
+    "placeholders": {
+      "api_name": {
+        "content": "$1",
+        "example": "Open-Meteo API"
+      }
+    }
+  },
+  "updateNoticePrefix": {
+    "message": "Fluent New Tab se ha actualizado a la versión $VERSION$. ",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "v3.1"
+      }
+    }
+  },
+  "updateNoticeChangelog": {
+    "message": "Ver registro de cambios"
   },
   "wizardWelcomeTitle": {
     "message": "Bienvenido a casa"
@@ -850,6 +685,90 @@
   "wizardFinalSupportDesc": {
     "message": "Ayuda a mantener el proyecto actualizado."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Documentación"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Aprende a usar Fluent New Tab."
+  },
+  "gridFullTitle": {
+    "message": "La red está llena"
+  },
+  "gridFullMessage": {
+    "message": "Has alcanzado el límite máximo de accesos directos de $LIMIT$ en la pantalla principal. Elimina algunos elementos o agrúpalos en una carpeta para liberar espacio.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "40"
+      }
+    }
+  },
+  "folderFullTitle": {
+    "message": "La carpeta está llena"
+  },
+  "folderFullMessage": {
+    "message": "Esta carpeta ha alcanzado el límite absoluto de $LIMIT$ elementos. Elimine algunos accesos directos antes de añadir otros nuevos.",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "39"
+      }
+    }
+  },
+  "searchingCity": {
+    "message": "Buscando..."
+  },
+  "noResultsFound": {
+    "message": "No se encontraron resultados"
+  },
+  "privacyPolicyLabel": {
+    "message": "Leer política de privacidad"
+  },
+  "bookmarksLabel": {
+    "message": "Marcadores"
+  },
+  "importBookmarksBtnText": {
+    "message": "Importar marcadores"
+  },
+  "importBookmarksWarningTitle": {
+    "message": "¿Importar marcadores?"
+  },
+  "importBookmarksWarningDesc": {
+    "message": "La importación de marcadores borrará sus atajos actuales. ¿Desea continuar?"
+  },
+  "editWallpaperLabel": {
+    "message": "Editar fondo de pantalla"
+  },
+  "uploadWallpaperBtnText": {
+    "message": "Subir"
+  },
+  "wallpaperUploadWarningTitle": {
+    "message": "Nota"
+  },
+  "wallpaperUploadWarningDesc": {
+    "message": "Dependiendo del dispositivo, los fondos de pantalla con relaciones de aspecto excepcionalmente altas o tamaños de archivo muy grandes pueden provocar tiempos de carga de extensiones más lentos."
+  },
+  "wallpaperDbErrorTitle": {
+    "message": "Error de almacenamiento"
+  },
+  "wallpaperDbErrorDesc": {
+    "message": "No se pudo guardar el fondo de pantalla en IndexedDB. El almacenamiento de tu navegador podría estar lleno o restringido."
+  },
+  "pauseLiveWallpaperLabel": {
+    "message": "Pausar fondo de pantalla"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Reproducir fondo de pantalla"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Pausar con batería baja (30%)"
+  },
+  "wallpaperDragText": {
+    "message": "Arrastra una imagen o video aquí o"
+  },
+  "readRecommendations": {
+    "message": "Leer recomendaciones"
+  },
   "searchEngineTip": {
     "message": "Puedes cambiar el motor de búsqueda aquí"
   },
@@ -858,5 +777,56 @@
   },
   "askAiEngineTip": {
     "message": "Puedes cambiar el proveedor de IA aquí"
+  },
+  "feedTitle": {
+    "message": "Feed"
+  },
+  "feedModeMinimal": {
+    "message": "Mínimo"
+  },
+  "feedModeExpanded": {
+    "message": "Expandido"
+  },
+  "feedModeHidden": {
+    "message": "Oculto"
+  },
+  "feedRssTitle": {
+    "message": "Editar feeds"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL de RSS o ATOM"
+  },
+  "feedAddField": {
+    "message": "Añadir campo"
+  },
+  "feedEmptyTitle": {
+    "message": "No hay elementos de feed disponibles"
+  },
+  "feedEmptyDesc": {
+    "message": "Abre Configuración > Feed > Editar RSS para configurar tus fuentes."
+  },
+  "feedAll": {
+    "message": "Todo"
+  },
+  "feedErrorTitle": {
+    "message": "Error del feed"
+  },
+  "feedErrorDesc": {
+    "message": "No se pudo obtener o procesar el feed RSS. Verifica la URL."
+  },
+  "btnUndo": {
+    "message": "Deshacer"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Invítame a un café"
+  },
+  "discussionsTitle": {
+    "message": "Discusiones"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Separar fondo de pantalla por tema"
   }
 }

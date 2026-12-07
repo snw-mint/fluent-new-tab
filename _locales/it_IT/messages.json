@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Giorno feriale"
   },
+  "timeFormatLabel": {
+    "message": "Formato ora"
+  },
+  "timeFormat24": {
+    "message": "24 ore"
+  },
+  "timeFormat24Sec": {
+    "message": "24 ore con secondi"
+  },
+  "timeFormat12": {
+    "message": "12 ore"
+  },
+  "timeFormat12Sec": {
+    "message": "12 ore con secondi"
+  },
+  "timeFormatCustom": {
+    "message": "Personalizzato"
+  },
+  "customPatternLabel": {
+    "message": "Formato personalizzato"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Fuso orario"
+  },
+  "timezonePlaceholder": {
+    "message": "Ora locale del PC"
+  },
   "weekday_0": {
     "message": "Domenica"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Prevista scarsa qualità dell'aria (AQI: $VALUE$)."
+  },
   "searchTitle": {
     "message": "Cerca"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Aiutateci a mantenere aggiornato il progetto."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Documentazione"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Scopri come usare Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "La griglia è piena"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Trascina qui un'immagine o un video o"
   },
+  "readRecommendations": {
+    "message": "Leggi i consigli"
+  },
   "searchEngineTip": {
     "message": "Puoi cambiare il motore di ricerca qui"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Puoi cambiare il provider IA qui"
+  },
+  "feedTitle": {
+    "message": "Feed"
+  },
+  "feedModeMinimal": {
+    "message": "Minimale"
+  },
+  "feedModeExpanded": {
+    "message": "Espanso"
+  },
+  "feedModeHidden": {
+    "message": "Nascosto"
+  },
+  "feedRssTitle": {
+    "message": "Modifica feed"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL RSS o ATOM"
+  },
+  "feedAddField": {
+    "message": "Aggiungi campo"
+  },
+  "feedEmptyTitle": {
+    "message": "Nessun elemento feed disponibile"
+  },
+  "feedEmptyDesc": {
+    "message": "Apri Impostazioni > Feed > Modifica RSS per configurare le tue fonti."
+  },
+  "feedAll": {
+    "message": "Tutto"
+  },
+  "feedErrorTitle": {
+    "message": "Errore feed"
+  },
+  "feedErrorDesc": {
+    "message": "Impossibile recuperare o analizzare il feed RSS. Controlla l'URL."
+  },
+  "btnUndo": {
+    "message": "Annulla"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Offrimi un caffè"
+  },
+  "discussionsTitle": {
+    "message": "Discussioni"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Separa sfondo per tema"
   }
 }

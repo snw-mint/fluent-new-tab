@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "星期"
   },
+  "timeFormatLabel": {
+    "message": "时间格式"
+  },
+  "timeFormat24": {
+    "message": "24小时制"
+  },
+  "timeFormat24Sec": {
+    "message": "24小时制（含秒）"
+  },
+  "timeFormat12": {
+    "message": "12小时制"
+  },
+  "timeFormat12Sec": {
+    "message": "12小时制（含秒）"
+  },
+  "timeFormatCustom": {
+    "message": "自定义"
+  },
+  "customPatternLabel": {
+    "message": "自定义格式"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "时区"
+  },
+  "timezonePlaceholder": {
+    "message": "本地电脑时间"
+  },
   "weekday_0": {
     "message": "周日"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "预计空气质量较差（AQI：$VALUE$）。"
+  },
   "searchTitle": {
     "message": "搜索"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "请协助保持项目内容的更新。"
   },
+  "wizardFinalDocsTitle": {
+    "message": "文档"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "了解如何使用 Fluent New Tab。"
+  },
   "gridFullTitle": {
     "message": "网格已满"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "将图片或视频拖放到此处，或"
   },
+  "readRecommendations": {
+    "message": "阅读建议"
+  },
   "searchEngineTip": {
     "message": "您可以在这里更改搜索引擎"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "由此更改 AI 提供商"
+  },
+  "feedTitle": {
+    "message": "订阅源"
+  },
+  "feedModeMinimal": {
+    "message": "精简"
+  },
+  "feedModeExpanded": {
+    "message": "展开"
+  },
+  "feedModeHidden": {
+    "message": "隐藏"
+  },
+  "feedRssTitle": {
+    "message": "编辑订阅源"
+  },
+  "feedRssUrlLabel": {
+    "message": "RSS 或 ATOM 链接"
+  },
+  "feedAddField": {
+    "message": "添加字段"
+  },
+  "feedEmptyTitle": {
+    "message": "暂无可用订阅内容"
+  },
+  "feedEmptyDesc": {
+    "message": "打开 设置 > 订阅源 > 编辑 RSS 以配置您的信息源。"
+  },
+  "feedAll": {
+    "message": "全部"
+  },
+  "feedErrorTitle": {
+    "message": "订阅源错误"
+  },
+  "feedErrorDesc": {
+    "message": "无法获取或解析 RSS 订阅源。请检查链接。"
+  },
+  "btnUndo": {
+    "message": "撤销"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "请我喝杯咖啡"
+  },
+  "discussionsTitle": {
+    "message": "讨论"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "按主题分开设置壁纸"
   }
 }

@@ -118,6 +118,36 @@
   "dateWeekday": {
     "message": "Den v týdnu"
   },
+  "timeFormatLabel": {
+    "message": "Formát času"
+  },
+  "timeFormat24": {
+    "message": "24 hodin"
+  },
+  "timeFormat24Sec": {
+    "message": "24 hodin se sekundami"
+  },
+  "timeFormat12": {
+    "message": "12 hodin"
+  },
+  "timeFormat12Sec": {
+    "message": "12 hodin se sekundami"
+  },
+  "timeFormatCustom": {
+    "message": "Vlastní"
+  },
+  "customPatternLabel": {
+    "message": "Vlastní vzor"
+  },
+  "customPatternPlaceholder": {
+    "message": "%HH:%mm:%ss"
+  },
+  "timezoneLabel": {
+    "message": "Časové pásmo"
+  },
+  "timezonePlaceholder": {
+    "message": "Místní čas PC"
+  },
   "weekday_0": {
     "message": "Neděle"
   },
@@ -418,6 +448,9 @@
       }
     }
   },
+  "alertAirQualityBad": {
+    "message": "Očekává se špatná kvalita ovzduší (AQI: $VALUE$)."
+  },
   "searchTitle": {
     "message": "Vyhledávání"
   },
@@ -649,6 +682,12 @@
   "wizardFinalSupportDesc": {
     "message": "Pomozte nám udržovat projekt aktuální."
   },
+  "wizardFinalDocsTitle": {
+    "message": "Dokumentace"
+  },
+  "wizardFinalDocsDesc": {
+    "message": "Naučte se používat Fluent New Tab."
+  },
   "gridFullTitle": {
     "message": "Mřížka je plná"
   },
@@ -724,6 +763,9 @@
   "wallpaperDragText": {
     "message": "Přetáhněte sem obrázek nebo video nebo"
   },
+  "readRecommendations": {
+    "message": "Přečíst doporučení"
+  },
   "searchEngineTip": {
     "message": "Zde můžete změnit vyhledávač"
   },
@@ -732,5 +774,56 @@
   },
   "askAiEngineTip": {
     "message": "Zde můžete změnit poskytovatele AI"
+  },
+  "feedTitle": {
+    "message": "Kanál"
+  },
+  "feedModeMinimal": {
+    "message": "Minimální"
+  },
+  "feedModeExpanded": {
+    "message": "Rozšířený"
+  },
+  "feedModeHidden": {
+    "message": "Skrytý"
+  },
+  "feedRssTitle": {
+    "message": "Upravit kanály"
+  },
+  "feedRssUrlLabel": {
+    "message": "URL RSS nebo ATOM"
+  },
+  "feedAddField": {
+    "message": "Přidat pole"
+  },
+  "feedEmptyTitle": {
+    "message": "Žádné položky kanálu nejsou k dispozici"
+  },
+  "feedEmptyDesc": {
+    "message": "Otevřete Nastavení > Kanál > Upravit RSS pro konfiguraci zdrojů."
+  },
+  "feedAll": {
+    "message": "Vše"
+  },
+  "feedErrorTitle": {
+    "message": "Chyba kanálu"
+  },
+  "feedErrorDesc": {
+    "message": "Nepodařilo se načíst nebo zpracovat RSS kanál. Zkontrolujte prosím URL."
+  },
+  "btnUndo": {
+    "message": "Zpět"
+  },
+  "tabFaviconPlaceholder": {
+    "message": "https://..."
+  },
+  "bmcTitle": {
+    "message": "Kup mi kávu"
+  },
+  "discussionsTitle": {
+    "message": "Diskuse"
+  },
+  "separateWallpaperByThemeLabel": {
+    "message": "Oddělená tapeta podle motivu"
   }
 }
