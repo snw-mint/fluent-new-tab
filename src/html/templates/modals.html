@@ -9,16 +9,6 @@
         </a>
       </div>
 
-      <div class="switch-row wallpaper-theme-switch-row">
-        <label for="toggleThemeWallpaper" class="setting-label-small">Separate wallpaper by theme</label>
-        <label class="switch">
-          <input type="checkbox" id="toggleThemeWallpaper" />
-          <span class="slider"></span>
-        </label>
-      </div>
-
-      <div class="modal-divider"></div>
-
       <div id="wallpaperSingleDropzoneWrapper" class="dropzones-single-wrapper">
         <div class="wallpaper-dropzone" id="wallpaperDropzone">
           <input type="file" id="wallpaperEditFileInput" accept="image/png, image/jpeg, image/webp, video/mp4, video/webm" style="display: none" />
@@ -131,6 +121,18 @@
             <span>Dark</span>
           </div>
         </div>
+      </div>
+
+      <div class="switch-row wallpaper-theme-switch-row">
+        <label for="toggleThemeWallpaper" class="setting-label-small">Separate wallpaper by theme</label>
+        <label class="fluent-checkbox">
+          <input type="checkbox" id="toggleThemeWallpaper" />
+          <span class="checkbox-box" aria-hidden="true">
+            <svg>
+              <use href="#icon-checkmark" />
+            </svg>
+          </span>
+        </label>
       </div>
 
       <div class="modal-actions">

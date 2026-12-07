@@ -195,9 +195,7 @@ export function syncWallpaperMediaRestrictions(isVideo: boolean): void {
     blurSlider.disabled = activeVideo;
   }
   if (blurRow) {
-    blurRow.classList.toggle('is-disabled', activeVideo);
-    blurRow.style.opacity = activeVideo ? '0.45' : '';
-    blurRow.style.pointerEvents = activeVideo ? 'none' : '';
+    blurRow.style.display = activeVideo ? 'none' : '';
   }
 
   const batteryPauseRow = document.getElementById('wallpaperBatteryPauseRow');
@@ -206,9 +204,7 @@ export function syncWallpaperMediaRestrictions(isVideo: boolean): void {
     batteryPauseToggle.disabled = !activeVideo;
   }
   if (batteryPauseRow) {
-    batteryPauseRow.classList.toggle('is-disabled', !activeVideo);
-    batteryPauseRow.style.opacity = activeVideo ? '' : '0.45';
-    batteryPauseRow.style.pointerEvents = activeVideo ? '' : 'none';
+    batteryPauseRow.style.display = activeVideo ? '' : 'none';
   }
 
   if (activeVideo) {
