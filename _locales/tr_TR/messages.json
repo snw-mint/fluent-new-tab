@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Düşük pilde duraklat (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Bir görsel veya video buraya sürükleyin veya"
+  },
   "searchEngineTip": {
     "message": "Arama motorunu buradan değiştirebilirsiniz"
   },

@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Bei niedrigem Akkustand pausieren (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Bild oder Video hierher ziehen oder"
+  },
   "searchEngineTip": {
     "message": "Hier können Sie die Suchmaschine ändern"
   },

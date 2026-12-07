@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Pune pe pauză la baterie descărcată (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Trage o imagine sau un videoclip aici sau"
+  },
   "searchEngineTip": {
     "message": "Puteți schimba motorul de căutare aici"
   },

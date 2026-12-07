@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Tạm dừng khi pin yếu (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Kéo hình ảnh hoặc video vào đây hoặc"
+  },
   "searchEngineTip": {
     "message": "Bạn có thể thay đổi công cụ tìm kiếm tại đây"
   },

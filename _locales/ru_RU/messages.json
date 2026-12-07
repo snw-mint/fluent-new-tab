@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Пауза при низком заряде (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Перетащите изображение или видео сюда или"
+  },
   "searchEngineTip": {
     "message": "Здесь можно изменить поисковую систему"
   },

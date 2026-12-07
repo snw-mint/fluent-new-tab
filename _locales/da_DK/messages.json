@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Sæt på pause ved lavt batteri (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Træk et billede eller en video herhen eller"
+  },
   "searchEngineTip": {
     "message": "Du kan ændre søgemaskinen her"
   },

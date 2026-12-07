@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Wstrzymaj przy niskim stanie baterii (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Przeciągnij obraz lub wideo tutaj albo"
+  },
   "searchEngineTip": {
     "message": "Tutaj możesz zmienić wyszukiwarkę"
   },

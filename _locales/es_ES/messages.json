@@ -475,6 +475,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Pausar con batería baja (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Arrastra una imagen o video aquí o"
+  },
   "mainUiScaleLabel": {
     "message": "Escala de interfaz de usuario principal"
   },

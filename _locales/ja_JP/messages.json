@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "バッテリー残量低下時に一時停止 (30%)"
   },
+  "wallpaperDragText": {
+    "message": "画像または動画をここにドラッグするか、"
+  },
   "searchEngineTip": {
     "message": "ここで検索エンジンを変更できます"
   },

@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "低电量时暂停 (30%)"
   },
+  "wallpaperDragText": {
+    "message": "将图片或视频拖放到此处，或"
+  },
   "searchEngineTip": {
     "message": "您可以在这里更改搜索引擎"
   },

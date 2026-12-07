@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Jeda saat baterai lemah (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Seret gambar atau video ke sini atau"
+  },
   "searchEngineTip": {
     "message": "Anda dapat mengubah mesin pencari di sini"
   },

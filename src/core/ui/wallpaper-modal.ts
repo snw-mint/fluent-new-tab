@@ -9,8 +9,7 @@ interface DropzoneElements {
   emptyState: HTMLElement | null;
   previewState: HTMLElement | null;
   previewThumb: HTMLImageElement | null;
-  videoInfo?: HTMLElement | null;
-  videoName?: HTMLElement | null;
+  previewVideo?: HTMLVideoElement | null;
   editThumbBtn: HTMLElement | null;
   deleteThumbBtn: HTMLElement | null;
 }
@@ -105,6 +104,31 @@ function setupDropzoneEvents(slot: Slot): void {
   });
 }
 
+function setVideoPreviewSource(video: HTMLVideoElement | null | undefined, url: string): void {
+  if (!video) return;
+  video.classList.remove('hidden');
+  video.addEventListener(
+    'loadedmetadata',
+    () => {
+      const targetTime = Number.isFinite(video.duration) && video.duration > 0 ? Math.min(0.1, video.duration / 2) : 0;
+      if (targetTime > 0) {
+        video.currentTime = targetTime;
+      }
+      video.pause();
+    },
+    { once: true },
+  );
+  video.src = url;
+}
+
+function clearVideoPreview(video: HTMLVideoElement | null | undefined): void {
+  if (!video) return;
+  video.pause();
+  video.removeAttribute('src');
+  video.load();
+  video.classList.add('hidden');
+}
+
 function setSlotFile(slot: Slot, file: File): void {
   const isVideo = slot.key === 'custom_wallpaper' && isAcceptedVideoFile(file);
   if (slot.key !== 'custom_wallpaper' && file.type.startsWith('video/')) {
@@ -119,23 +143,17 @@ function setSlotFile(slot: Slot, file: File): void {
     slot.tempUrl = null;
   }
 
+  slot.tempUrl = URL.createObjectURL(file);
+
   if (isVideo) {
     if (slot.elements.previewThumb) {
       slot.elements.previewThumb.src = '';
       slot.elements.previewThumb.classList.add('hidden');
     }
-    if (slot.elements.videoInfo) {
-      slot.elements.videoInfo.classList.remove('hidden');
-    }
-    if (slot.elements.videoName) {
-      slot.elements.videoName.textContent = file.name;
-    }
+    setVideoPreviewSource(slot.elements.previewVideo, slot.tempUrl);
     setThemeSwitchLocked(true);
   } else {
-    slot.tempUrl = URL.createObjectURL(file);
-    if (slot.elements.videoInfo) {
-      slot.elements.videoInfo.classList.add('hidden');
-    }
+    clearVideoPreview(slot.elements.previewVideo);
     if (slot.elements.previewThumb) {
       slot.elements.previewThumb.classList.remove('hidden');
       slot.elements.previewThumb.src = slot.tempUrl;
@@ -162,12 +180,7 @@ function clearSlot(slot: Slot): void {
     slot.elements.previewThumb.src = '';
     slot.elements.previewThumb.classList.remove('hidden');
   }
-  if (slot.elements.videoInfo) {
-    slot.elements.videoInfo.classList.add('hidden');
-  }
-  if (slot.elements.videoName) {
-    slot.elements.videoName.textContent = '';
-  }
+  clearVideoPreview(slot.elements.previewVideo);
   if (slot.elements.fileInput) {
     slot.elements.fileInput.value = '';
   }
@@ -190,28 +203,17 @@ async function loadSlot(slot: Slot): Promise<void> {
 
   const blob = await getWallpaperFromDB(slot.key);
   if (blob) {
+    slot.tempUrl = URL.createObjectURL(blob);
     if (slot.key === 'custom_wallpaper' && blob.type.startsWith('video/')) {
       slot.isVideo = true;
       if (slot.elements.previewThumb) {
         slot.elements.previewThumb.src = '';
         slot.elements.previewThumb.classList.add('hidden');
       }
-      if (slot.elements.videoInfo) {
-        slot.elements.videoInfo.classList.remove('hidden');
-      }
-      if (slot.elements.videoName) {
-        const savedName =
-          (blob as File).name ||
-          localStorage.getItem(VIDEO_FILENAME_STORAGE_KEY) ||
-          (blob.type === 'video/webm' ? 'wallpaper.webm' : 'wallpaper.mp4');
-        slot.elements.videoName.textContent = savedName;
-      }
+      setVideoPreviewSource(slot.elements.previewVideo, slot.tempUrl);
       setThemeSwitchLocked(true);
     } else {
-      slot.tempUrl = URL.createObjectURL(blob);
-      if (slot.elements.videoInfo) {
-        slot.elements.videoInfo.classList.add('hidden');
-      }
+      clearVideoPreview(slot.elements.previewVideo);
       if (slot.elements.previewThumb) {
         slot.elements.previewThumb.classList.remove('hidden');
         slot.elements.previewThumb.src = slot.tempUrl;
@@ -225,9 +227,7 @@ async function loadSlot(slot: Slot): Promise<void> {
       slot.elements.previewThumb.src = '';
       slot.elements.previewThumb.classList.remove('hidden');
     }
-    if (slot.elements.videoInfo) {
-      slot.elements.videoInfo.classList.add('hidden');
-    }
+    clearVideoPreview(slot.elements.previewVideo);
     slot.elements.previewState?.classList.add('hidden');
     slot.elements.emptyState?.classList.remove('hidden');
     slot.elements.dropzone?.classList.remove('has-image');
@@ -256,6 +256,7 @@ function initModal(): void {
     modal.classList.remove('active');
     document.removeEventListener('keydown', handleKeyDown);
     for (const slot of slots) {
+      clearVideoPreview(slot.elements.previewVideo);
       if (slot.tempUrl) {
         URL.revokeObjectURL(slot.tempUrl);
         slot.tempUrl = null;
@@ -299,8 +300,7 @@ function initModal(): void {
         emptyState: document.getElementById('wallpaperDropzoneEmpty'),
         previewState: document.getElementById('wallpaperDropzonePreview'),
         previewThumb: document.getElementById('wallpaperPreviewThumb') as HTMLImageElement | null,
-        videoInfo: document.getElementById('wallpaperPreviewVideoInfo'),
-        videoName: document.getElementById('wallpaperPreviewVideoName'),
+        previewVideo: document.getElementById('wallpaperPreviewVideo') as HTMLVideoElement | null,
         editThumbBtn: document.getElementById('editWallpaperThumbBtn'),
         deleteThumbBtn: document.getElementById('deleteWallpaperThumbBtn'),
       },

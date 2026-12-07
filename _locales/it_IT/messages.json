@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Metti in pausa con batteria scarica (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Trascina qui un'immagine o un video o"
+  },
   "searchEngineTip": {
     "message": "Puoi cambiare il motore di ricerca qui"
   },

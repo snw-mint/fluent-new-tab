@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Pauzeren bij bijna lege batterij (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Sleep een afbeelding of video hierheen of"
+  },
   "searchEngineTip": {
     "message": "Hier kunt u de zoekmachine wijzigen"
   },

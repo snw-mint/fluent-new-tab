@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "I-pause kapag mababa ang baterya (30%)"
   },
+  "wallpaperDragText": {
+    "message": "I-drag ang larawan o video rito o"
+  },
   "searchEngineTip": {
     "message": "Maaari mong baguhin ang search engine dito"
   },

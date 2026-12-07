@@ -766,6 +766,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Pause on low battery (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Drag an image or video here or"
+  },
   "readRecommendations": {
     "message": "Read recommendations"
   },

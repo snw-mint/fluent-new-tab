@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Szüneteltetés alacsony akkumulátornál (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Húzz ide egy képet vagy videót, vagy"
+  },
   "searchEngineTip": {
     "message": "Itt tudod megváltoztatni a keresőt"
   },

@@ -727,6 +727,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "배터리 부족 시 일시중지 (30%)"
   },
+  "wallpaperDragText": {
+    "message": "이미지 또는 동영상을 여기로 드래그하거나"
+  },
   "searchEngineTip": {
     "message": "여기에서 검색 엔진을 변경할 수 있습니다."
   },

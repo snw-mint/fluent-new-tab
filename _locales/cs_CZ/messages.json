@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Pozastavit při nízké baterii (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Přetáhněte sem obrázek nebo video nebo"
+  },
   "searchEngineTip": {
     "message": "Zde můžete změnit vyhledávač"
   },

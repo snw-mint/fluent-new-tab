@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Παύση σε χαμηλή μπαταρία (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Σύρετε μια εικόνα ή ένα βίντεο εδώ ή"
+  },
   "searchEngineTip": {
     "message": "Μπορείτε να αλλάξετε τη μηχανή αναζήτησης εδώ"
   },

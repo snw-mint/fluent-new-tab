@@ -721,6 +721,9 @@
   "pauseOnLowBatteryLabel": {
     "message": "Keskeytä akun ollessa vähissä (30%)"
   },
+  "wallpaperDragText": {
+    "message": "Vedä kuva tai video tähän tai"
+  },
   "searchEngineTip": {
     "message": "Voit vaihtaa hakukonetta tästä"
   },

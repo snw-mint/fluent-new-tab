@@ -18,19 +18,14 @@
               <use href="#icon-image" />
             </svg>
             <span class="dropzone-text">
-              <span data-i18n="visualSearchDragText">Drag an image here or</span>
+              <span data-i18n="wallpaperDragText">Drag an image or video here or</span>
               <span data-i18n="visualSearchUploadLink">upload a file</span>
             </span>
           </div>
 
           <div class="dropzone-preview hidden" id="wallpaperDropzonePreview">
             <img id="wallpaperPreviewThumb" class="dropzone-thumb" alt="Wallpaper Preview" />
-            <div id="wallpaperPreviewVideoInfo" class="dropzone-video-info hidden">
-              <svg class="dropzone-video-icon" width="36" height="36" viewBox="0 0 24 24" aria-hidden="true">
-                <use href="#icon-play" />
-              </svg>
-              <span id="wallpaperPreviewVideoName" class="dropzone-video-name"></span>
-            </div>
+            <video id="wallpaperPreviewVideo" class="dropzone-thumb hidden" muted playsinline preload="metadata"></video>
             <div class="dropzone-actions">
               <button type="button" id="editWallpaperThumbBtn" class="dropzone-action-btn edit-btn" title="Change">
                 <svg class="icon-outline" width="18" height="18" viewBox="0 0 24 24">
@@ -60,7 +55,7 @@
 
             <div class="dropzone-empty" id="wallpaperDropzoneEmptyLight">
               <svg class="dropzone-icon" width="28" height="28" viewBox="0 0 24 24">
-                <use href="#icon-image" />
+                <use href="#icon-weather-sunny" />
               </svg>
               <span class="dropzone-text">
                 <span data-i18n="visualSearchDragText">Drag an image here or</span>
@@ -82,10 +77,6 @@
               </div>
             </div>
           </div>
-          <div class="dual-card-label">
-            <svg width="14" height="14" viewBox="0 0 24 24"><use href="#icon-weather-sunny" /></svg>
-            <span>Light</span>
-          </div>
         </div>
 
         <div class="dual-dropzone-item">
@@ -94,7 +85,7 @@
 
             <div class="dropzone-empty" id="wallpaperDropzoneEmptyDark">
               <svg class="dropzone-icon" width="28" height="28" viewBox="0 0 24 24">
-                <use href="#icon-image" />
+                <use href="#icon-weather-moon" />
               </svg>
               <span class="dropzone-text">
                 <span data-i18n="visualSearchDragText">Drag an image here or</span>
@@ -115,10 +106,6 @@
                 </button>
               </div>
             </div>
-          </div>
-          <div class="dual-card-label">
-            <svg width="14" height="14" viewBox="0 0 24 24"><use href="#icon-weather-moon" /></svg>
-            <span>Dark</span>
           </div>
         </div>
       </div>
