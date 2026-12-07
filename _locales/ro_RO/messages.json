@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Se așteaptă o calitate slabă a aerului (AQI: $VALUE$)."
+    "message": "Se așteaptă o calitate slabă a aerului (AQI: $VALUE$).",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Căutare"

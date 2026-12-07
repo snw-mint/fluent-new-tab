@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Dålig luftkvalitet (AQI: $VALUE$) förväntas."
+    "message": "Dålig luftkvalitet (AQI: $VALUE$) förväntas.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Sök"

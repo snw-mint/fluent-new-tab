@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Oczekiwana słaba jakość powietrza (AQI: $VALUE$)."
+    "message": "Oczekiwana słaba jakość powietrza (AQI: $VALUE$).",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Wyszukiwanie"

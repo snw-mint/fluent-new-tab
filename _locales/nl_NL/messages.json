@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Slechte luchtkwaliteit (AQI: $VALUE$) verwacht."
+    "message": "Slechte luchtkwaliteit (AQI: $VALUE$) verwacht.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Zoeken"

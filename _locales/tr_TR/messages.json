@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Kötü hava kalitesi (AQI: $VALUE$) bekleniyor."
+    "message": "Kötü hava kalitesi (AQI: $VALUE$) bekleniyor.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Arama"

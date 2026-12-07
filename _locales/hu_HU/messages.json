@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Rossz levegőminőség (AQI: $VALUE$) várható."
+    "message": "Rossz levegőminőség (AQI: $VALUE$) várható.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Keresés"

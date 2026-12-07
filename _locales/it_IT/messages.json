@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Prevista scarsa qualità dell'aria (AQI: $VALUE$)."
+    "message": "Prevista scarsa qualità dell'aria (AQI: $VALUE$).",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Cerca"

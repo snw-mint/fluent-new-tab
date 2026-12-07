@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Huonoa ilmanlaatua (AQI: $VALUE$) odotettavissa."
+    "message": "Huonoa ilmanlaatua (AQI: $VALUE$) odotettavissa.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Haku"

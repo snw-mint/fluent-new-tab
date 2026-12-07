@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Inaasahan ang masamang kalidad ng hangin (AQI: $VALUE$)."
+    "message": "Inaasahan ang masamang kalidad ng hangin (AQI: $VALUE$).",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Search"

@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Ожидается плохое качество воздуха (AQI: $VALUE$)."
+    "message": "Ожидается плохое качество воздуха (AQI: $VALUE$).",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Поиск"

@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "大気質の悪化（AQI: $VALUE$）が予想されます。"
+    "message": "大気質の悪化（AQI: $VALUE$）が予想されます。",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "検索"

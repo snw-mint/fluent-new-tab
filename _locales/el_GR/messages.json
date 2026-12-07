@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Αναμένεται κακή ποιότητα αέρα (AQI: $VALUE$)."
+    "message": "Αναμένεται κακή ποιότητα αέρα (AQI: $VALUE$).",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Αναζήτηση"

@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Očekává se špatná kvalita ovzduší (AQI: $VALUE$)."
+    "message": "Očekává se špatná kvalita ovzduší (AQI: $VALUE$).",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Vyhledávání"

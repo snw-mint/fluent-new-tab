@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Очікується погана якість повітря (AQI: $VALUE$)."
+    "message": "Очікується погана якість повітря (AQI: $VALUE$).",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Пошук"

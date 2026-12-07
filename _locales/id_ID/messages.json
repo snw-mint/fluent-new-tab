@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Kualitas udara buruk (AQI: $VALUE$) diperkirakan terjadi."
+    "message": "Kualitas udara buruk (AQI: $VALUE$) diperkirakan terjadi.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Pencarian"

@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "预计空气质量较差（AQI：$VALUE$）。"
+    "message": "预计空气质量较差（AQI：$VALUE$）。",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "搜索"

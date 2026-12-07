@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "대기질 나쁨(AQI: $VALUE$)이 예상됩니다."
+    "message": "대기질 나쁨(AQI: $VALUE$)이 예상됩니다.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "검색"

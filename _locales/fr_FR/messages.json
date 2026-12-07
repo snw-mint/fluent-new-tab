@@ -449,7 +449,13 @@
     }
   },
   "alertAirQualityBad": {
-    "message": "Mauvaise qualité de l'air (IQA : $VALUE$) prévue."
+    "message": "Mauvaise qualité de l'air (IQA : $VALUE$) prévue.",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "165"
+      }
+    }
   },
   "searchTitle": {
     "message": "Rechercher"
