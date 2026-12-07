@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Nie udało się zapisać tapety w IndexedDB. Pamięć przeglądarki może być pełna lub ograniczona."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Wstrzymaj tapetę"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Odtwórz tapetę"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Wstrzymaj przy niskim stanie baterii (30%)"
+  },
   "searchEngineTip": {
     "message": "Tutaj możesz zmienić wyszukiwarkę"
   },

@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Не удалось сохранить обои в IndexedDB. Возможно, хранилище браузера переполнено или ограничено."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Приостановить обои"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Воспроизвести обои"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Пауза при низком заряде (30%)"
+  },
   "searchEngineTip": {
     "message": "Здесь можно изменить поисковую систему"
   },

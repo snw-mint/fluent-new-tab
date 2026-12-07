@@ -757,6 +757,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Failed to save the wallpaper in IndexedDB. Your browser storage might be full or restricted."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Pause wallpaper"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Play wallpaper"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Pause on low battery (30%)"
+  },
   "readRecommendations": {
     "message": "Read recommendations"
   },

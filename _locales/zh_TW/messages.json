@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "無法將桌布儲存至 IndexedDB。您的瀏覽器儲存空間可能已滿或受到限制。"
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "暫停桌布"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "播放桌布"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "低電量時暫停 (30%)"
+  },
   "searchEngineTip": {
     "message": "您可以在這裡更改搜尋引擎"
   },

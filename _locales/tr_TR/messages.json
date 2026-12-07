@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Duvar kağıdı IndexedDB'ye kaydedilemedi. Tarayıcı depolama alanınız dolu veya kısıtlı olabilir."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Duvar kağıdını duraklat"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Duvar kağıdını oynat"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Düşük pilde duraklat (30%)"
+  },
   "searchEngineTip": {
     "message": "Arama motorunu buradan değiştirebilirsiniz"
   },

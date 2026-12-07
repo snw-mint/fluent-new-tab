@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Das Hintergrundbild konnte nicht in IndexedDB gespeichert werden. Der Browserspeicher ist möglicherweise voll oder eingeschränkt."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Hintergrund pausieren"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Hintergrund abspielen"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Bei niedrigem Akkustand pausieren (30%)"
+  },
   "searchEngineTip": {
     "message": "Hier können Sie die Suchmaschine ändern"
   },

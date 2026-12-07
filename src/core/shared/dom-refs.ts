@@ -133,6 +133,7 @@ export const overlayToggleBtn = getById<HTMLDivElement>('overlay-toggle-btn');
 export const overlaySliderContainer = getById<HTMLDivElement>('overlay-slider-container');
 export const overlaySlider = getById<HTMLInputElement>('wallpaper-overlay-slider');
 export const wallpaperBlurSlider = getById<HTMLInputElement>('wallpaperBlurSlider');
+export const toggleWallpaperBatteryPause = getById<HTMLInputElement>('toggleWallpaperBatteryPause');
 
 export const askAiBtn = getById<HTMLButtonElement>('askAiBtn');
 export const toggleAskAi = getById<HTMLInputElement>('toggleAskAi');

@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Taustakuvan tallentaminen IndexedDB:hen epäonnistui. Selaimen tallennustila voi olla täynnä tai rajoitettu."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Keskeytä taustakuva"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Toista taustakuva"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Keskeytä akun ollessa vähissä (30%)"
+  },
   "searchEngineTip": {
     "message": "Voit vaihtaa hakukonetta tästä"
   },

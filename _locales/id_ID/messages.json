@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Gagal menyimpan wallpaper ke IndexedDB. Penyimpanan browser Anda mungkin penuh atau dibatasi."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Jeda wallpaper"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Putar wallpaper"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Jeda saat baterai lemah (30%)"
+  },
   "searchEngineTip": {
     "message": "Anda dapat mengubah mesin pencari di sini"
   },

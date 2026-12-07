@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Αποτυχία αποθήκευσης της ταπετσαρίας στο IndexedDB. Ο χώρος αποθήκευσης του προγράμματος περιήγησης ενδέχεται να είναι πλήρης ή περιορισμένος."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Παύση ταπετσαρίας"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Αναπαραγωγή ταπετσαρίας"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Παύση σε χαμηλή μπαταρία (30%)"
+  },
   "searchEngineTip": {
     "message": "Μπορείτε να αλλάξετε τη μηχανή αναζήτησης εδώ"
   },

@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Impossibile salvare lo sfondo in IndexedDB. Lo spazio di archiviazione del browser potrebbe essere pieno o limitato."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Metti in pausa lo sfondo"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Riproduci lo sfondo"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Metti in pausa con batteria scarica (30%)"
+  },
   "searchEngineTip": {
     "message": "Puoi cambiare il motore di ricerca qui"
   },

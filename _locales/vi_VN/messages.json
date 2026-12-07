@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Không thể lưu hình nền vào IndexedDB. Bộ nhớ trình duyệt của bạn có thể đã đầy hoặc bị hạn chế."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Tạm dừng hình nền"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Phát hình nền"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Tạm dừng khi pin yếu (30%)"
+  },
   "searchEngineTip": {
     "message": "Bạn có thể thay đổi công cụ tìm kiếm tại đây"
   },

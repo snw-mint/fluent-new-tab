@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Не вдалося зберегти шпалери в IndexedDB. Сховище браузера може бути заповнене або обмежене."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Призупинити шпалери"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Відтворити шпалери"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Пауза за низького заряду (30%)"
+  },
   "searchEngineTip": {
     "message": "Ви можете змінити пошукову систему тут"
   },

@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Échec de l'enregistrement du fond d'écran dans IndexedDB. Le stockage de votre navigateur est peut-être plein ou restreint."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Mettre en pause le fond d'écran"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Lire le fond d'écran"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Mettre en pause si batterie faible (30%)"
+  },
   "searchEngineTip": {
     "message": "Vous pouvez changer de moteur de recherche ici"
   },

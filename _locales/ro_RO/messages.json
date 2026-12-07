@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Nu s-a putut salva imaginea de fundal în IndexedDB. Spațiul de stocare al browserului poate fi plin sau restricționat."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Pune pe pauză fundalul"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Redă fundalul"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Pune pe pauză la baterie descărcată (30%)"
+  },
   "searchEngineTip": {
     "message": "Puteți schimba motorul de căutare aici"
   },

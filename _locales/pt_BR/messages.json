@@ -757,6 +757,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Falha ao salvar o papel de parede no IndexedDB. O armazenamento do navegador pode estar cheio ou restrito."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Pausar papel de parede"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Reproduzir papel de parede"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Pausar com bateria baixa (30%)"
+  },
   "readRecommendations": {
     "message": "Ler recomendações"
   },

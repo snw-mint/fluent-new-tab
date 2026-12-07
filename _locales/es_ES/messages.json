@@ -466,6 +466,15 @@
   "wallpaperDbErrorDesc": {
     "message": "No se pudo guardar el fondo de pantalla en IndexedDB. El almacenamiento de tu navegador podría estar lleno o restringido."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Pausar fondo de pantalla"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Reproducir fondo de pantalla"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Pausar con batería baja (30%)"
+  },
   "mainUiScaleLabel": {
     "message": "Escala de interfaz de usuario principal"
   },

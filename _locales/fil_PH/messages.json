@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Nabigong i-save ang wallpaper sa IndexedDB. Maaaring puno o limitado ang storage ng iyong browser."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "I-pause ang wallpaper"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "I-play ang wallpaper"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "I-pause kapag mababa ang baterya (30%)"
+  },
   "searchEngineTip": {
     "message": "Maaari mong baguhin ang search engine dito"
   },

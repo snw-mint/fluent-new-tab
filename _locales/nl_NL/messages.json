@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Kan de achtergrond niet opslaan in IndexedDB. De opslag van je browser is mogelijk vol of beperkt."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Achtergrond pauzeren"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Achtergrond afspelen"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Pauzeren bij bijna lege batterij (30%)"
+  },
   "searchEngineTip": {
     "message": "Hier kunt u de zoekmachine wijzigen"
   },

@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "无法将壁纸保存到 IndexedDB。您的浏览器存储空间可能已满或受到限制。"
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "暂停壁纸"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "播放壁纸"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "低电量时暂停 (30%)"
+  },
   "searchEngineTip": {
     "message": "您可以在这里更改搜索引擎"
   },

@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Det gick inte att spara bakgrundsbilden i IndexedDB. Webbläsarens lagring kan vara full eller begränsad."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Pausa bakgrundsbild"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Spela bakgrundsbild"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Pausa vid lågt batteri (30%)"
+  },
   "searchEngineTip": {
     "message": "Du kan ändra sökmotor här"
   },

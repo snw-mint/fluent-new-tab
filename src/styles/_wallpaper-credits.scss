@@ -70,3 +70,80 @@ body[data-feed-active='true']:has(.feed-drawer.open) .wallpaper-credits {
 .wallpaper-credit-link:hover {
   text-decoration: underline !important;
 }
+
+.wallpaper-playback-control {
+  position: fixed;
+  bottom: 0.75rem;
+  left: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem;
+  border: none;
+  background: transparent;
+  color: #000000;
+  font-family: inherit;
+  font-size: var(--font-size-xs);
+  font-weight: 400;
+  z-index: 100;
+  cursor: pointer;
+  opacity: 0.45;
+  transition:
+    opacity 0.25s ease,
+    bottom 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+
+  html[data-theme='dark'] & {
+    color: #ffffff;
+  }
+
+  svg {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+  }
+
+  body[data-wallpaper-active='true'] & svg {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+  }
+
+  .wallpaper-playback-label {
+    max-width: 0;
+    opacity: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    margin-left: 0;
+    transition:
+      max-width 0.25s ease,
+      opacity 0.2s ease,
+      margin-left 0.25s ease;
+  }
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+    outline: none;
+
+    .wallpaper-playback-label {
+      max-width: 12rem;
+      opacity: 1;
+      margin-left: 0.35rem;
+    }
+  }
+}
+
+html[data-feed-active='true'][data-feed-mode='minimal']:not(:has(.feed-drawer.open)) .wallpaper-playback-control,
+html[data-feed-active='true']:has(.feed-drawer.minimal:not(.open)) .wallpaper-playback-control,
+body[data-feed-active='true']:has(.feed-drawer.minimal:not(.open)) .wallpaper-playback-control {
+  bottom: calc(3rem + 0.5rem);
+}
+
+html[data-feed-active='true'][data-feed-mode='expanded']:not(:has(.feed-drawer.open)) .wallpaper-playback-control,
+html[data-feed-active='true']:has(.feed-drawer.expanded:not(.open)) .wallpaper-playback-control,
+body[data-feed-active='true']:has(.feed-drawer.expanded:not(.open)) .wallpaper-playback-control {
+  bottom: calc(10rem + 0.5rem);
+}
+
+html[data-feed-active='true']:has(.feed-drawer.open) .wallpaper-playback-control,
+body[data-feed-active='true']:has(.feed-drawer.open) .wallpaper-playback-control {
+  opacity: 0;
+  pointer-events: none;
+}

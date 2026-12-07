@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "壁紙を IndexedDB に保存できませんでした。ブラウザのストレージがいっぱいか制限されている可能性があります。"
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "壁紙を一時停止"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "壁紙を再生"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "バッテリー残量低下時に一時停止 (30%)"
+  },
   "searchEngineTip": {
     "message": "ここで検索エンジンを変更できます"
   },

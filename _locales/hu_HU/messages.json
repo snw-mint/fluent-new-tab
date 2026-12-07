@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Nem sikerült menteni a háttérképet az IndexedDB-be. A böngésző tárhelye megtelt vagy korlátozott lehet."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Háttérkép szüneteltetése"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Háttérkép lejátszása"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Szüneteltetés alacsony akkumulátornál (30%)"
+  },
   "searchEngineTip": {
     "message": "Itt tudod megváltoztatni a keresőt"
   },

@@ -10,6 +10,11 @@ import * as refs from '@/core/shared/dom-refs';
 import { getInputTarget, getSelectTarget } from '@/core/shared/dom-utils';
 import { applyAccentColor } from '@/core/boot/theme';
 import { getDisplayScaleBounds, getDisplayScaleForType, applyDisplayScale, getTimeFormat } from '@/core/boot/display';
+import {
+  setBatteryAutoPauseEnabled,
+  syncVideoPlaybackState,
+  syncWallpaperMediaRestrictions,
+} from '@/core/boot/wallpaper-render';
 
 import { currentCityData, activeShortcutDropdowns } from '@/core/shared/state';
 import { WeatherUnit, WallpaperType, WallpaperSource } from '@/core/shared/types';
@@ -1051,16 +1056,12 @@ export function bindReduceEffectsFeature(): void {
   const toggleDisableAnimations = document.getElementById('toggleDisableAnimations') as HTMLInputElement | null;
 
   const applyAnimationsDisabled = (disabled: boolean) => {
-    const wallpaperVideo = document.getElementById('wallpaperVideo') as HTMLVideoElement | null;
     if (disabled) {
       document.documentElement.classList.add('animations-disabled');
-      wallpaperVideo?.pause();
     } else {
       document.documentElement.classList.remove('animations-disabled');
-      if (wallpaperVideo && !document.hidden) {
-        wallpaperVideo.play().catch(() => {});
-      }
     }
+    syncVideoPlaybackState();
   };
 
   if (toggleReduceEffects) {
@@ -1404,6 +1405,16 @@ export function bindWallpaperFeature(options: any, getWallpaperEngine: () => Pro
         options.setWallpaperBlur('0');
       }
     });
+  }
+
+  if (refs.toggleWallpaperBatteryPause) {
+    refs.toggleWallpaperBatteryPause.checked = localStorage.getItem('wallpaperPauseOnLowBattery') === 'true';
+    refs.toggleWallpaperBatteryPause.addEventListener('change', (event) => {
+      const target = event.target as HTMLInputElement | null;
+      if (!target) return;
+      setBatteryAutoPauseEnabled(target.checked);
+    });
+    syncWallpaperMediaRestrictions(localStorage.getItem('wallpaperIsVideo') === 'true');
   }
 }
 

@@ -60,7 +60,9 @@ body[data-wallpaper-active='true'] {
   .shortcut-title,
   .menu-btn,
   .menu-btn svg,
-  .wallpaper-credits {
+  .wallpaper-credits,
+  .wallpaper-playback-control,
+  .wallpaper-playback-control svg {
     color: #ffffff !important;
     fill: #ffffff !important;
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);

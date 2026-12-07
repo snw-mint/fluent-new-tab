@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Nepodařilo se uložit tapetu do IndexedDB. Úložiště prohlížeče může být plné nebo omezené."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Pozastavit tapetu"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Přehrát tapetu"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Pozastavit při nízké baterii (30%)"
+  },
   "searchEngineTip": {
     "message": "Zde můžete změnit vyhledávač"
   },

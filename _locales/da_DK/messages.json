@@ -712,6 +712,15 @@
   "wallpaperDbErrorDesc": {
     "message": "Kunne ikke gemme baggrunden i IndexedDB. Din browsers lagerplads er muligvis fuld eller begrænset."
   },
+  "pauseLiveWallpaperLabel": {
+    "message": "Sæt baggrund på pause"
+  },
+  "playLiveWallpaperLabel": {
+    "message": "Afspil baggrund"
+  },
+  "pauseOnLowBatteryLabel": {
+    "message": "Sæt på pause ved lavt batteri (30%)"
+  },
   "searchEngineTip": {
     "message": "Du kan ændre søgemaskinen her"
   },
