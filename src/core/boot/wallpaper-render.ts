@@ -9,7 +9,7 @@
 import { getWallpaperCache } from '@/core/shared/state';
 
 const WALLPAPER_DB_NAME = 'FluentNewTabDB';
-const WALLPAPER_DB_VERSION = 1;
+const WALLPAPER_DB_VERSION = 2;
 export const WALLPAPER_STORE_NAME = 'wallpapers';
 
 let dbPromise: Promise<IDBDatabase> | null = null;
@@ -150,6 +150,10 @@ export function openWallpaperDB(): Promise<IDBDatabase> {
 
     request.onsuccess = (event) => {
       const db = (event.target as IDBOpenDBRequest).result;
+      db.onversionchange = () => {
+        db.close();
+        dbPromise = null;
+      };
       db.onclose = () => {
         dbPromise = null;
       };

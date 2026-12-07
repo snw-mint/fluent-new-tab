@@ -123,10 +123,17 @@
           key = isDark ? 'custom_wallpaper_dark' : 'custom_wallpaper_light';
         }
 
-        const req = indexedDB.open('FluentNewTabDB', 1);
+        const req = indexedDB.open('FluentNewTabDB', 2);
+        req.onupgradeneeded = function (e) {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains('wallpapers')) {
+            db.createObjectStore('wallpapers');
+          }
+        };
         req.onerror = () => resolve(null);
         req.onsuccess = function (e) {
           const db = e.target.result;
+          db.onversionchange = () => db.close();
           if (!db.objectStoreNames.contains('wallpapers')) {
             resolve(null);
             return;
