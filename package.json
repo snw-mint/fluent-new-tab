@@ -10,7 +10,7 @@
     "icons": "node scripts/generate-icons.mjs"
   },
   "devDependencies": {
-    "@crxjs/vite-plugin": "^2.4.0",
+    "@crxjs/vite-plugin": "^3.0.0",
     "@fluentui/svg-icons": "^1.1.344",
     "@types/chrome": "^0.1.42",
     "@types/node": "^25.9.1",
@@ -25,7 +25,8 @@
   },
   "overrides": {
     "@crxjs/vite-plugin": {
-      "rollup": "^2.80.0"
+      "rollup": "^2.80.0",
+      "node-html-parser": "^9.0.22"
     }
   },
   "allowScripts": {
