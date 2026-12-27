@@ -142,5 +142,64 @@ export function initBasicSearchUI(
 
   if (askAiBtn) {
     askAiBtn.style.display = askAiEnabled ? 'flex' : 'none';
+    if (!askAiBtn.querySelector('.ask-ai-sparkle-svg')) {
+      const starPath =
+        'M-3.34 24.94C-2.36 25.64 -1.19 26 0 26L0 25.98C1.13 25.99 2.24 25.66 3.18 25.04C4.13 24.42 4.87 23.53 5.31 22.5L7.76 15.04C8.33 13.35 9.28 11.82 10.54 10.56C11.8 9.3 13.34 8.36 15.03 7.79L22.14 5.48C23.29 5.08 24.28 4.33 24.97 3.33C25.66 2.33 26.02 1.14 26 -0.07C25.98 -1.29 25.57 -2.46 24.84 -3.43C24.11 -4.4 23.09 -5.12 21.93 -5.48L14.91 -7.76C13.22 -8.32 11.67 -9.28 10.41 -10.54C9.14 -11.81 8.19 -13.35 7.63 -15.05L5.32 -22.16C4.91 -23.29 4.17 -24.27 3.18 -24.96C2.2 -25.65 1.02 -26.01 -0.18 -26C-1.38 -25.99 -2.55 -25.61 -3.52 -24.9C-4.5 -24.2 -5.23 -23.21 -5.61 -22.07L-7.94 -14.9C-8.51 -13.25 -9.44 -11.75 -10.66 -10.52C-11.89 -9.28 -13.38 -8.34 -15.02 -7.76L-22.13 -5.47C-22.98 -5.18 -23.74 -4.69 -24.37 -4.05C-24.99 -3.41 -25.46 -2.63 -25.73 -1.77C-26 -0.92 -26.07 -0.02 -25.93 0.87C-25.79 1.76 -25.45 2.6 -24.93 3.33C-24.22 4.32 -23.22 5.07 -22.06 5.46L-15.05 7.74C-13.35 8.31 -11.8 9.27 -10.53 10.54C-10.19 10.88 -9.87 11.23 -9.58 11.61C-8.78 12.64 -8.17 13.8 -7.76 15.04L-5.45 22.14C-5.05 23.27 -4.32 24.25 -3.34 24.94Z';
+      askAiBtn.innerHTML = `
+        <svg class="ask-ai-sparkle-svg" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+          <defs>
+            <path id="askAiStarShape" d="${starPath}" />
+            <radialGradient id="askAiGradPurple" gradientUnits="userSpaceOnUse" cx="19.79" cy="29.64" r="38.05">
+              <stop offset="0.333" stop-color="#ae7fe2" stop-opacity="1" />
+              <stop offset="0.666" stop-color="#ae7fe2" stop-opacity="0.5" />
+              <stop offset="1" stop-color="#ae7fe2" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="askAiGradCyan" gradientUnits="userSpaceOnUse" cx="-27.03" cy="-28.28" r="116.01">
+              <stop offset="0.2" stop-color="#3ccbf4" stop-opacity="1" />
+              <stop offset="0.249" stop-color="#3ccbf4" stop-opacity="0.5" />
+              <stop offset="0.299" stop-color="#3ccbf4" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <g class="ask-ai-star-small-before">
+            <use href="#askAiStarShape" class="ask-ai-stroke-base" stroke-width="7" />
+            <use href="#askAiStarShape" class="ask-ai-stroke-tint" stroke-width="7" />
+          </g>
+          <g class="ask-ai-star-large-before">
+            <use href="#askAiStarShape" class="ask-ai-stroke-base" stroke-width="6" />
+            <use href="#askAiStarShape" class="ask-ai-stroke-tint" stroke-width="6" />
+          </g>
+          <g class="ask-ai-spark ask-ai-spark-1">
+            <use href="#askAiStarShape" fill="#1493df" />
+            <use href="#askAiStarShape" fill="url(#askAiGradPurple)" />
+            <use href="#askAiStarShape" fill="url(#askAiGradCyan)" />
+            <use href="#askAiStarShape" class="ask-ai-spark-flash" fill="#01feff" />
+          </g>
+          <g class="ask-ai-spark ask-ai-spark-2">
+            <use href="#askAiStarShape" fill="#1493df" />
+            <use href="#askAiStarShape" fill="url(#askAiGradPurple)" />
+            <use href="#askAiStarShape" fill="url(#askAiGradCyan)" />
+            <use href="#askAiStarShape" class="ask-ai-spark-flash" fill="#01feff" />
+          </g>
+          <g class="ask-ai-spark ask-ai-spark-3">
+            <use href="#askAiStarShape" fill="#1493df" />
+            <use href="#askAiStarShape" fill="url(#askAiGradPurple)" />
+            <use href="#askAiStarShape" fill="url(#askAiGradCyan)" />
+            <use href="#askAiStarShape" class="ask-ai-spark-flash" fill="#01feff" />
+          </g>
+          <g class="ask-ai-star-small-after">
+            <use href="#askAiStarShape" fill="#1493df" />
+            <use href="#askAiStarShape" fill="url(#askAiGradPurple)" />
+            <use href="#askAiStarShape" fill="url(#askAiGradCyan)" />
+            <use href="#askAiStarShape" class="ask-ai-after-small-flash" fill="#00feff" />
+          </g>
+          <g class="ask-ai-star-large-after">
+            <use href="#askAiStarShape" fill="#1493df" />
+            <use href="#askAiStarShape" fill="url(#askAiGradPurple)" />
+            <use href="#askAiStarShape" fill="url(#askAiGradCyan)" />
+            <use href="#askAiStarShape" class="ask-ai-after-large-flash" fill="#00feff" />
+          </g>
+        </svg>
+      `;
+    }
   }
 }

@@ -290,11 +290,6 @@ export function updateAskAiUiState(
   searchWrapper.classList.toggle('ask-ai-active', active);
   searchWrapper.classList.toggle('ai-active', active);
 
-  const inactiveIcon = askAiBtn.querySelector('.ask-ai-icon-inactive') as HTMLElement | null;
-  const activeIcon = askAiBtn.querySelector('.ask-ai-icon-active') as HTMLElement | null;
-  if (inactiveIcon) inactiveIcon.style.display = active ? 'none' : 'block';
-  if (activeIcon) activeIcon.style.display = active ? 'block' : 'none';
-
   const dropdown = document.getElementById('engineDropdown');
   const currentIcon = document.getElementById('currentEngineIcon') as HTMLImageElement | null;
   const searchEngineTip = document.getElementById('searchEngineTip');
